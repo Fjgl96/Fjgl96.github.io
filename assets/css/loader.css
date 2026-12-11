@@ -1,31 +1,40 @@
-/* Loader de arranque tipo consola. Solo en la portada, una vez por sesión.
-   Lo crea assets/js/loader.js; sin JavaScript no aparece nada. */
+/* Loader de entrada con cubos isométricos que caen y arman un bloque.
+   Solo en la portada, una vez por sesión. Lo crea assets/js/loader.js;
+   sin JavaScript no aparece nada. */
 #arranque {
   position: fixed;
   inset: 0;
   z-index: 10000;
   background: #040b14;
-  color: #d7e3f0;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 24px;
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-  font-size: 15px;
-  line-height: 1.7;
+  gap: 22px;
   cursor: pointer;
-  transition: opacity .45s ease, visibility .45s ease;
+  transition: opacity .5s ease, visibility .5s ease;
 }
 #arranque.arranque--fuera { opacity: 0; visibility: hidden; }
-#arranque .arranque-caja { width: min(640px, 100%); }
-#arranque .arranque-prompt { color: #149ddd; font-weight: 700; margin-bottom: 10px; }
-#arranque .arranque-prompt span { color: #d7e3f0; font-weight: 400; }
-#arranque .arranque-linea { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: 0; transform: translateY(4px); transition: opacity .15s, transform .15s; }
-#arranque .arranque-linea.visible { opacity: 1; transform: none; }
-#arranque .arranque-ok { color: #2ecc71; font-weight: 700; }
-#arranque .arranque-barra { margin-top: 18px; height: 6px; background: #13253a; border-radius: 3px; overflow: hidden; }
-#arranque .arranque-relleno { display: block; height: 6px; width: 0; background: #149ddd; transition: width .2s linear; }
-#arranque .arranque-pie { margin-top: 8px; display: flex; justify-content: space-between; font-size: 12px; color: #7f93a8; }
-#arranque .arranque-cursor { display: inline-block; width: 8px; height: 1em; background: #149ddd; vertical-align: -2px; animation: arranque-parpadeo 1s steps(1) infinite; }
-@keyframes arranque-parpadeo { 50% { opacity: 0; } }
-@media (max-width: 576px) { #arranque { font-size: 13px; } }
+#arranque svg { width: min(220px, 50vw); height: auto; overflow: visible; }
+#arranque .cubo {
+  opacity: 0;
+  transform: translateY(-70px);
+  animation: cubo-cae .42s cubic-bezier(.2, .9, .3, 1.15) forwards;
+}
+#arranque .cara-top { fill: #2eafec; }
+#arranque .cara-izq { fill: #149ddd; }
+#arranque .cara-der { fill: #0b6d9e; }
+#arranque .cubo polygon { stroke: #040b14; stroke-width: 1.2; stroke-linejoin: round; }
+#arranque.arranque--listo svg { animation: bloque-pulso .5s ease; }
+#arranque .arranque-nombre {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  letter-spacing: .35em;
+  text-transform: uppercase;
+  color: #9fb3c8;
+  opacity: 0;
+  animation: nombre-entra .6s ease .5s forwards;
+}
+@keyframes cubo-cae { to { opacity: 1; transform: translateY(0); } }
+@keyframes bloque-pulso { 50% { transform: scale(1.04); } }
+@keyframes nombre-entra { to { opacity: 1; } }
