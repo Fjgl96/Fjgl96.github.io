@@ -1,0 +1,40 @@
+/* Loader de entrada con cubos isométricos que caen y arman un bloque.
+   Solo en la portada, una vez por sesión. Lo crea assets/js/loader.js;
+   sin JavaScript no aparece nada. */
+#arranque {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: #040b14;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  cursor: pointer;
+  transition: opacity .5s ease, visibility .5s ease;
+}
+#arranque.arranque--fuera { opacity: 0; visibility: hidden; }
+#arranque svg { width: min(220px, 50vw); height: auto; overflow: visible; }
+#arranque .cubo {
+  opacity: 0;
+  transform: translateY(-70px);
+  animation: cubo-cae .42s cubic-bezier(.2, .9, .3, 1.15) forwards;
+}
+#arranque .cara-top { fill: #2eafec; }
+#arranque .cara-izq { fill: #149ddd; }
+#arranque .cara-der { fill: #0b6d9e; }
+#arranque .cubo polygon { stroke: #040b14; stroke-width: 1.2; stroke-linejoin: round; }
+#arranque.arranque--listo svg { animation: bloque-pulso .5s ease; }
+#arranque .arranque-nombre {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  letter-spacing: .35em;
+  text-transform: uppercase;
+  color: #9fb3c8;
+  opacity: 0;
+  animation: nombre-entra .6s ease .5s forwards;
+}
+@keyframes cubo-cae { to { opacity: 1; transform: translateY(0); } }
+@keyframes bloque-pulso { 50% { transform: scale(1.04); } }
+@keyframes nombre-entra { to { opacity: 1; } }
