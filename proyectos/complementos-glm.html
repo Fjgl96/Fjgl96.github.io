@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complementos GLM para Excel y PowerPoint | Francisco Guerrero</title>
+  <meta name="description" content="Un asistente de IA dentro de Excel y PowerPoint, con tu propia API key de GLM o de un proveedor compatible con OpenAI, que trabaja paso a paso y revisa modelos financieros.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0b6d9e">
+  <link rel="canonical" href="https://fjgl96.github.io/proyectos/complementos-glm.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Complementos GLM para Excel y PowerPoint | Francisco Guerrero">
+  <meta property="og:description" content="Un asistente de IA dentro de Excel y PowerPoint, con tu propia API key de GLM o de un proveedor compatible con OpenAI, que trabaja paso a paso y revisa modelos financieros.">
+  <meta property="og:url" content="https://fjgl96.github.io/proyectos/complementos-glm.html">
+  <meta property="og:image" content="https://fjgl96.github.io/assets/img/og-image.jpg">
+  <meta property="og:image:alt" content="Complementos GLM para Excel y PowerPoint, proyecto de Francisco Guerrero">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://fjgl96.github.io/assets/img/og-image.jpg">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700|Raleway:400,600,700|Poppins:400,500,600,700&display=swap" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/custom.css" rel="stylesheet">
+  <link href="../assets/css/subpagina.css" rel="stylesheet">
+</head>
+<body class="subpagina">
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <header class="sub-top">
+    <div class="container">
+      <a href="../index.html#proyectos" class="sub-volver">
+        <i class="bi bi-arrow-left" aria-hidden="true"></i> Proyectos
+      </a>
+      <a href="../index.html" class="sub-marca">Francisco Guerrero</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <article class="container sub-wrap">
+
+      <header class="sub-head">
+        <span class="proyecto-estado proyecto-estado--curso">En desarrollo</span>
+        <h1>Complementos GLM para Excel y PowerPoint</h1>
+        <p class="sub-lead">Un asistente de IA dentro de Office, con tu propia API key y cada paso a la vista.</p>
+        <div class="proyecto-links"><a href="https://github.com/Fjgl96/glm-ppt" target="_blank" rel="noopener" class="btn-repo">Código PowerPoint <i class="bi bi-github" aria-hidden="true"></i></a><span class="proyecto-nota">Excel: repositorio privado</span></div>
+      </header>
+
+      <figure class="proyecto-media sub-figura">
+        <img width="900" height="400" src="../assets/img/proyectos/flujo-complementos-glm.svg" alt="Diagrama de los complementos GLM: Excel y PowerPoint hablan con un servidor local en la PC, que llama a GLM o a un proveedor compatible con OpenAI" loading="lazy" decoding="async">
+        <figcaption>Un servidor local entre Office y el modelo; cada pedido avanza paso a paso.</figcaption>
+      </figure>
+
+      <section class="sub-seccion" aria-labelledby="t-que">
+        <h2 id="t-que">Qué es</h2>
+        <p>El complemento de Excel es un chat al estilo de Claude para Excel que funciona con GLM de Z.ai o con cualquier proveedor compatible con OpenAI, como OpenRouter, DeepSeek u Ollama local. Un servidor en tu PC hace de puente entre el libro y el modelo, y ves cada paso mientras ocurre.</p>
+        <p class="proyecto-concepto"><strong>El concepto.</strong> Un modelo de lenguaje puede saber finanzas y aun así romper un libro por no conocer Excel: el ancho de columna se ve en caracteres pero se escribe en puntos, las fórmulas en español no son las de la API y los códigos con ceros se vuelven números. Por eso las herramientas validan por código lo que el modelo escribe, y el conocimiento de Excel viaja en guías que el modelo lee cuando las necesita.</p>
+        <ul class="proyecto-tech"><li>Office.js</li><li>Node.js</li><li>Python</li><li>GLM (Z.ai)</li><li>API compatible con OpenAI</li></ul>
+      </section>
+
+      <section class="sub-seccion" aria-labelledby="t-bloques">
+        <h2 id="t-bloques">Qué hace</h2>
+        <p>Lo pruebo con un banco de escenarios que mide al modelo real, no a reglas escritas para pasar los casos.</p>
+        <div class="notas-grid"><div class="nota-bloque"><h3>Revisión de modelos</h3><p>Un backlog con el hallazgo, la celda que lo prueba y el criterio de aceptación.</p></div><div class="nota-bloque"><h3>Ejecutor y verificador</h3><p>Uno corrige ítem por ítem; otro, con contexto limpio, lo comprueba leyendo celdas.</p></div><div class="nota-bloque"><h3>Archivos y fotos</h3><p>Analiza Excel, CSV, PDF y capturas con Python en tu PC.</p></div><div class="nota-bloque"><h3>Recetas financieras</h3><p>Proyecto inmobiliario, DCF y tres estados que cuadran.</p></div></div>
+        <p>El complemento de PowerPoint genera un borrador de diapositiva, deja editar su título y sus puntos, y lo inserta como diapositiva editable. Solo la instrucción escrita en el panel va al proveedor.</p>
+      </section>
+
+      <section class="sub-seccion" aria-labelledby="t-contacto">
+        <h2 id="t-contacto">¿Tu equipo revisa modelos a mano?</h2>
+        <p>Si revisar un modelo grande les toma días, escríbeme: el criterio de revisión de este asistente se adapta a los estándares de tu equipo.</p>
+        <div class="proyecto-links">
+          <a href="../index.html#contact" class="btn-demo">Escríbeme <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer id="footer" class="sub-footer">
+    <div class="container">
+      <div class="copyright">&copy; <strong><span>Francisco Guerrero López</span></strong></div>
+      <div class="credits"><span lang="en">Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a></span></div>
+    </div>
+  </footer>
+</body>
+</html>
