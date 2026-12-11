@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fjgl96.github.io/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fjgl96.github.io/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <!-- fpa-pack en WIP (no listo): fuera del sitemap hasta republicar -->
   <url><loc>https://fjgl96.github.io/proyectos/lab-planeamiento.html</loc><lastmod>2026-09-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://fjgl96.github.io/proyectos/panel-minero.html</loc><lastmod>2026-09-03</lastmod><priority>0.8</priority></url>
@@ -18,4 +18,7 @@
   <url><loc>https://fjgl96.github.io/agentes/briefs-visuales.html</loc><lastmod>2026-09-03</lastmod><priority>0.7</priority></url>
   <url><loc>https://fjgl96.github.io/agentes/tutoria-cfa.html</loc><lastmod>2026-09-03</lastmod><priority>0.7</priority></url>
   <url><loc>https://fjgl96.github.io/proyectos/portfolio-suite.html</loc><lastmod>2026-09-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://fjgl96.github.io/proyectos/goodfinance-academy.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://fjgl96.github.io/proyectos/xlrisk.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
+  <url><loc>https://fjgl96.github.io/proyectos/complementos-glm.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
 </urlset>

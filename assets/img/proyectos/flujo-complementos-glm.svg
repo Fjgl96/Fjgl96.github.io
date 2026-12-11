@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="Flujo de los complementos GLM: Excel y PowerPoint, servidor local y modelo de lenguaje">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#9db9d6"/>
+  </marker>
+  <style>
+    .bx{fill:#ffffff;stroke:#cfe0f2;stroke-width:1.5}
+    .bxa{fill:#149ddd;stroke:#149ddd;stroke-width:1.5}
+    .bxg{fill:#f5f8fd;stroke:#cfe0f2;stroke-width:1.5;stroke-dasharray:5 4}
+    .t{font-family:Raleway,Helvetica,Arial,sans-serif;font-size:14px;font-weight:700;fill:#173b6c}
+    .ta{font-family:Raleway,Helvetica,Arial,sans-serif;font-size:15px;font-weight:700;fill:#fff}
+    .s{font-family:'Open Sans',Helvetica,Arial,sans-serif;font-size:11px;fill:#6f7180}
+    .sa{font-family:'Open Sans',Helvetica,Arial,sans-serif;font-size:11px;fill:#dff3fc}
+    .lb{font-family:Poppins,Helvetica,Arial,sans-serif;font-size:10px;font-weight:600;letter-spacing:1.2px;fill:#a8b6cc}
+    .ln{stroke:#9db9d6;stroke-width:1.6;fill:none;marker-end:url(#ar)}
+    .fm{font-family:'Courier New',monospace;font-size:10.5px;fill:#6f7180}
+  </style>
+</defs>
+<rect width="900" height="400" fill="#f5f8fd"/>
+<text class="lb" x="16" y="22">OFFICE</text><text class="lb" x="330" y="22">SERVIDOR LOCAL</text><text class="lb" x="640" y="22">MODELO</text><rect class="bx" x="16" y="70" width="230" height="70" rx="8"/><text class="t" x="131.0" y="95.0" text-anchor="middle">Excel</text><text class="s" x="131.0" y="112.0" text-anchor="middle">chat en vivo, backlog de revisión</text><text class="s" x="131.0" y="126.0" text-anchor="middle">archivos, fotos y Python</text><rect class="bx" x="16" y="170" width="230" height="70" rx="8"/><text class="t" x="131.0" y="195.0" text-anchor="middle">PowerPoint</text><text class="s" x="131.0" y="212.0" text-anchor="middle">borrador de diapositiva</text><text class="s" x="131.0" y="226.0" text-anchor="middle">editable antes de insertar</text><path class="ln" d="M246 105 H288 V155 H326"/><path class="ln" d="M246 205 H288 V155 H326"/><rect class="bxa" x="330" y="95" width="240" height="120" rx="8"/><text class="ta" x="450.0" y="145.0" text-anchor="middle">Servidor Node.js</text><text class="sa" x="450.0" y="162.0" text-anchor="middle">HTTPS local en tu PC</text><text class="sa" x="450.0" y="176.0" text-anchor="middle">herramientas validadas por código</text><path class="ln" d="M570 155 H604 V105 H636"/><path class="ln" d="M570 155 H604 V205 H636"/><rect class="bx" x="640" y="70" width="244" height="70" rx="8"/><text class="t" x="762.0" y="101.0" text-anchor="middle">GLM (Z.ai)</text><text class="s" x="762.0" y="118.0" text-anchor="middle">con tu propia API key</text><rect class="bx" x="640" y="170" width="244" height="70" rx="8"/><text class="t" x="762.0" y="201.0" text-anchor="middle">Compatible con OpenAI</text><text class="s" x="762.0" y="218.0" text-anchor="middle">OpenRouter, DeepSeek, Ollama local</text><rect class="bx" x="180" y="285" width="110" height="34" rx="6"/><text class="fm" x="235" y="306" text-anchor="middle">Piensa</text><path class="ln" d="M290 302 L316 302"/><rect class="bx" x="320" y="285" width="110" height="34" rx="6"/><text class="fm" x="375" y="306" text-anchor="middle">Ejecuta</text><path class="ln" d="M430 302 L456 302"/><rect class="bx" x="460" y="285" width="110" height="34" rx="6"/><text class="fm" x="515" y="306" text-anchor="middle">Revisa</text><path class="ln" d="M570 302 L596 302"/><rect class="bx" x="600" y="285" width="110" height="34" rx="6"/><text class="fm" x="655" y="306" text-anchor="middle">Sigue</text><text class="lb" x="16" y="306">CADA PEDIDO</text><text class="s" x="16" y="382">Ves cada paso mientras ocurre, y puedes detenerlo o deshacer lo que cambió en el libro.</text></svg>

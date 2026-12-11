@@ -1,6 +1,6 @@
 # fjgl96.github.io
 
-Sitio personal de Francisco Guerrero López — finanzas corporativas y valuación.
+Sitio personal de Francisco Guerrero López: finanzas corporativas y valuación.
 Construido sobre la plantilla [iPortfolio](https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/) de BootstrapMade.
 
 El sitio se publica en **https://fjgl96.github.io/**. Todas las URL absolutas
@@ -18,6 +18,9 @@ index.html                 Portada (una sola página, navegación por anclas)
 proyectos/                 Una sub-página por proyecto
   fpa-pack.html            FP&A Monthly Pack (caso sintético, primero en portada)
   lab-planeamiento.html    Laboratorio de Planeamiento Financiero
+  goodfinance-academy.html Plataforma de práctica de Good Finance (tutor de IA)
+  xlrisk.html              Fork de XLRisk (Monte Carlo en Excel)
+  complementos-glm.html    Complementos GLM para Excel y PowerPoint
   portfolio-suite.html     En desarrollo
   panel-minero.html
   wacc-lab.html            Laboratorio de Costo de Capital (Good Finance)
@@ -61,7 +64,7 @@ assets/
 
 Secciones: Inicio · Perfil · Proyectos · Automatización financiera · Research · CV · Contacto.
 
-La portada funciona como índice: muestra siete proyectos y cinco flujos, y el detalle vive en las sub-páginas.
+La portada funciona como índice: muestra diez proyectos y cinco flujos, y el detalle vive en las sub-páginas.
 
 ## Criterio de datos
 
