@@ -179,3 +179,7 @@ body.subpagina:has(.sub-wrap--ancho) .sub-top .container { max-width: 1140px; }
 /* Los diagramas de decisión y de traza llevan texto de 8 px: reducirlos a 680
    los vuelve ilegibles en el teléfono. Se muestran a tamaño real y se deslizan. */
 .sub-figura--denso .sub-figura-lienzo img { min-width: 856px; }
+
+/* Enlaces de contacto en el pie de las subpáginas */
+.sub-footer-links { margin-bottom: 8px; font-size: 14px; }
+.sub-footer-links a { color: #f4f6fd; text-decoration: underline; text-underline-offset: 2px; }

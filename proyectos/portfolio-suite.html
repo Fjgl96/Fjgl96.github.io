@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio Suite | Francisco Guerrero</title>
   <meta name="description" content="Suite de gestión de portafolio con la estructura societaria escrita en código: el Directorio fija los parámetros, el comité clasifica y el risk engine veta.">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#0b6d9e">
   <link rel="canonical" href="https://fjgl96.github.io/proyectos/portfolio-suite.html">
   <meta property="og:type" content="article">
@@ -54,7 +54,7 @@
         <h2 id="t-que">La tesis</h2>
         <p class="proyecto-concepto">
           <strong>El código determinista toca la plata; los agentes proponen y el código dispone.</strong>
-          Todo lo que mueve capital —o simula moverlo— es código probado, sin modelo de lenguaje en el
+          Todo lo que mueve capital (o simula moverlo) es código probado, sin modelo de lenguaje en el
           medio. El agente decide solo en la zona difusa, y hasta sus órdenes pasan por el mismo motor
           de riesgo que las demás.
         </p>
@@ -62,7 +62,7 @@
           La idea que ordena el sistema es que un portafolio no se gobierna con una función, se gobierna
           con una estructura. Así que la estructura está escrita: el Directorio fija targets, bandas,
           topes y <span lang="en">kill-switch</span> en un solo archivo de parámetros, y cambiarlo es
-          literalmente un acta —un <em>commit</em> versionado—. Ningún número de gobierno vive
+          literalmente un acta: un <em>commit</em> versionado. Ningún número de gobierno vive
           incrustado en la lógica.
         </p>
         <ul class="proyecto-tech">
@@ -77,11 +77,11 @@
           targets. La zona decide quién manda.
         </p>
         <div class="notas-grid">
-          <div class="nota-bloque"><h3>Verde — manda la política</h3>
+          <div class="nota-bloque"><h3>Verde: manda la política</h3>
             <p>Dentro de banda. Si la desviación pasa el umbral, rebalanceo completo a los targets, escalonado bajo los topes por orden y por ciclo.</p></div>
-          <div class="nota-bloque"><h3>Amarilla — decide el agente</h3>
+          <div class="nota-bloque"><h3>Amarilla: decide el agente</h3>
             <p>La zona difusa entre ambas bandas. Aquí actúa el gestor agéntico, con un contrato fijo: recibe contexto y devuelve órdenes con su fundamento. Hoy es determinista; el contrato ya admite un modelo.</p></div>
-          <div class="nota-bloque"><h3>Roja — frena el riesgo</h3>
+          <div class="nota-bloque"><h3>Roja: frena el riesgo</h3>
             <p>Desviación fuera de banda: rebalanceo forzado. Pérdida diaria bajo el umbral de corte: alto total y rearme manual.</p></div>
         </div>
       </section>
@@ -135,8 +135,8 @@
         </p>
         <p class="proyecto-concepto">
           <strong>Lo que el modelo no captura.</strong> El percentil 10 es negativo: hay semanas en que
-          se paga en lugar de cobrar. Y quedan fuera tres riesgos que importan: contraparte —la pata en
-          perpetuo vive en el exchange—, liquidación de la pata corta y movimientos de
+          se paga en lugar de cobrar. Y quedan fuera tres riesgos que importan: contraparte (la pata en
+          perpetuo vive en el exchange), liquidación de la pata corta y movimientos de
           <span lang="en">basis</span>. Ponerlo por escrito es parte del entregable.
         </p>
       </section>
@@ -151,11 +151,12 @@
           <div class="nota-bloque"><h3>Custodia y estructura legal</h3><p>El cuello de botella real, y no es técnico.</p></div>
         </div>
       </section>
-      <section class="sub-seccion" aria-labelledby="t-contacto">
-        <h2 id="t-contacto">¿Un sistema así para tu portafolio o tu proceso?</h2>
-        <p>Si operas un portafolio con reglas o tienes un proceso financiero que se repite cada mes, escríbeme y vemos si se puede sistematizar con el mismo criterio: parámetros versionados, riesgo que veta y registro auditable.</p>
+      <section class="sub-seccion" aria-labelledby="t-rol">
+        <h2 id="t-rol">Mi rol y resultado</h2>
+        <p><strong>Mi rol.</strong> Lo diseño y construyo.</p>
+        <p><strong>Resultado.</strong> En desarrollo: corre en backtest y paper trading, sin ejecución real.</p>
         <div class="proyecto-links">
-          <a href="../index.html#contact" class="btn-demo">Escríbeme <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="../index.html#proyectos" class="btn-repo">Ver más proyectos <i class="bi bi-grid" aria-hidden="true"></i></a>
         </div>
       </section>
     </article>
@@ -163,6 +164,7 @@
 
   <footer id="footer" class="sub-footer">
     <div class="container">
+      <div class="sub-footer-links"><a href="../assets/docs/cv-francisco-guerrero.pdf">CV en PDF</a> · <a href="https://www.linkedin.com/in/fguerrerol01/" target="_blank" rel="me noopener">LinkedIn</a> · <a href="https://github.com/Fjgl96" target="_blank" rel="me noopener">GitHub</a> · <a href="mailto:fguerrerolopez@udesa.edu.ar">Correo</a></div>
       <div class="copyright">&copy; <strong><span>Francisco Guerrero López</span></strong></div>
       <div class="credits"><span lang="en">Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a></span></div>
     </div>
