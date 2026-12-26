@@ -108,8 +108,8 @@
           <div class="io-bloque"><h3>Entra</h3><p>Balance general y estado de resultados, en PDF o Excel,
             uno o varios periodos. Las hojas no necesitan tener la misma estructura entre años ni
             llamarse de ninguna manera en particular.</p></div>
-          <div class="io-bloque io-bloque--salida"><h3>Sale</h3><p>El reporte listo para el directorio —en
-            pantalla, impreso o editable— y, por separado, la minuta con las inconsistencias que el
+          <div class="io-bloque io-bloque--salida"><h3>Sale</h3><p>El reporte listo para el directorio (en
+            pantalla, impreso o editable) y, por separado, la minuta con las inconsistencias que el
             archivo trae y quién tiene que resolverlas antes de que se presente.</p></div>
         </div>
       </section>
@@ -158,7 +158,7 @@
         <p class="proyecto-concepto"><strong>Quién escribe qué.</strong> Los ratios, el enrutamiento por
           sector y país y la generación de las tres salidas son código determinista: los mismos datos
           producen las mismas láminas y las mismas cifras, siempre. Lo que aporta el modelo es la lectura
-          —qué hallazgo gobierna el caso y cómo se redacta el comentario—, no el cálculo. Si el número lo
+          (qué hallazgo gobierna el caso y cómo se redacta el comentario), no el cálculo. Si el número lo
           inventara un modelo, esto no serviría para nada.</p>
       </section>
 
@@ -167,8 +167,8 @@
         <p class="proyecto-nota"><em>Caso sintético con fines demostrativos: la empresa, las cifras y los documentos son inventados y no corresponden a ningún cliente real.</em></p>
         <p>Hasta acá es el plano. Lo que sigue es el flujo corriendo entero, sin intervención manual entre
           etapas, sobre un juego de estados financieros que parece bueno hasta que se lo mira dos veces.
-          <strong>Entra</strong> un Excel de cuatro hojas —un balance y un estado de resultados por cada
-          uno de dos ejercicios— de una distribuidora mayorista, con estructuras que no coinciden entre
+          <strong>Entra</strong> un Excel de cuatro hojas (un balance y un estado de resultados por cada
+          uno de dos ejercicios) de una distribuidora mayorista, con estructuras que no coinciden entre
           años. <strong>Sale</strong> todo lo que ves abajo.</p>
 
         <h3 class="paper-sub">Las cuatro cifras del año</h3>
@@ -241,8 +241,8 @@
           el patrimonio, que el encabezado diga el periodo que las cifras realmente tienen, que el plan de
           cuentas no haya cambiado de un año al otro sin aviso.</p>
         <p>Queda además una pregunta abierta del hallazgo anterior: de dónde salieron los 1,29 millones
-          que perdió el operativo. Parte de la respuesta está acá abajo —una cuenta de 395.000 soles que
-          existe en 2028 y no existía en 2027—, y ahí se ve para qué sirve el segundo documento.
+          que perdió el operativo. Parte de la respuesta está acá abajo (una cuenta de 395.000 soles que
+          existe en 2028 y no existía en 2027), y ahí se ve para qué sirve el segundo documento.
           <strong>Sobre este archivo encontró tres defectos reales</strong> y dejó constancia de seis
           verificaciones que pasaron. Sale en un DOCX escrito para contabilidad, no para el directorio:
           hechos, números y la acción sugerida al pie de cada observación, sin interpretación de negocio.
@@ -257,7 +257,7 @@
         </div>
         <p class="proyecto-concepto">Las verificaciones que pasaron están ahí a propósito: una minuta que
           sólo lista problemas se lee como alarmista; una que además deja constancia de lo que revisó se
-          lee como un control. Y el orden importa —la minuta sale antes que las láminas—, así que si algo
+          lee como un control. Y el orden importa (la minuta sale antes que las láminas), así que si algo
           no cuadra, el reporte espera. Un dato malo se discute con contabilidad, no en la reunión de
           directorio.</p>
       </section>
@@ -294,21 +294,21 @@
             prueba</strong>. La distorsión cambiaria y los tres problemas de calidad están puestos ahí
             para ver si el flujo los encontraba. Los encontró.</p>
           <p>La empresa, NUTRIANDES DISTRIBUCIONES S.A.C., no existe, y los ejercicios son 2027 y 2028
-            —futuros a propósito— para que nadie los confunda con algo real. El generador verifica sus
+            (futuros a propósito) para que nadie los confunda con algo real. El generador verifica sus
             propias invariantes contables al correr, así que el caso se puede reconstruir desde cero.</p>
         </div>
         <div class="notas-grid">
           <div class="nota-bloque">
             <h3>Entrada</h3>
-            <p><a href="../assets/demo/reporte-ejecutivo/caso_sintetico.py">caso_sintetico.py</a> — define el caso y verifica la ecuación patrimonial<br>
-               <a href="../assets/demo/reporte-ejecutivo/generar_xlsx.py">generar_xlsx.py</a> — escribe el Excel imitando el layout real<br>
-               <a href="../assets/demo/reporte-ejecutivo/caso_demo.xlsx">caso_demo.xlsx</a> — el archivo de entrada</p>
+            <p><a href="../assets/demo/reporte-ejecutivo/caso_sintetico.py">caso_sintetico.py</a>: define el caso y verifica la ecuación patrimonial<br>
+               <a href="../assets/demo/reporte-ejecutivo/generar_xlsx.py">generar_xlsx.py</a>: escribe el Excel imitando el layout real<br>
+               <a href="../assets/demo/reporte-ejecutivo/caso_demo.xlsx">caso_demo.xlsx</a>: el archivo de entrada</p>
           </div>
           <div class="nota-bloque">
             <h3>Intermedios</h3>
-            <p><a href="../assets/demo/reporte-ejecutivo/data.json">data.json</a> — datos extraídos, dos periodos<br>
-               <a href="../assets/demo/reporte-ejecutivo/ratios.json">ratios.json</a> — ratios y variaciones<br>
-               <a href="../assets/demo/reporte-ejecutivo/slide_plan.json">slide_plan.json</a> — plan de láminas y distorsiones</p>
+            <p><a href="../assets/demo/reporte-ejecutivo/data.json">data.json</a>: datos extraídos, dos periodos<br>
+               <a href="../assets/demo/reporte-ejecutivo/ratios.json">ratios.json</a>: ratios y variaciones<br>
+               <a href="../assets/demo/reporte-ejecutivo/slide_plan.json">slide_plan.json</a>: plan de láminas y distorsiones</p>
           </div>
           <div class="nota-bloque">
             <h3>Salidas y flujo</h3>
@@ -332,7 +332,7 @@
               mejora de mayor valor pendiente: control de gestión lo pide de manera explícita.</li>
             <li><strong>No tiene tests automatizados todavía.</strong> El generador del caso verifica sus
               invariantes al correr, pero el flujo en sí no tiene suite de regresión. Este caso sintético
-              es el insumo natural para armarla —entrada fija, salida esperada conocida— y es lo
+              es el insumo natural para armarla (entrada fija, salida esperada conocida) y es lo
               siguiente.</li>
             <li><strong>La capa de país es sólo Perú.</strong> Las observaciones normativas de la minuta y
               las alertas regulatorias no aplican fuera de ese marco.</li>
@@ -345,18 +345,10 @@
         </div>
       </section>
 
-      <section class="sub-seccion" aria-labelledby="t-cta">
-        <h2 id="t-cta">Si tu cierre se parece a este</h2>
-        <p>Todo lo de arriba salió de una corrida sobre un archivo que ni siquiera estaba prolijo. Si
-          armas reporte de directorio todos los meses ya sabes cuál es la parte que no te deja analizar:
-          no es pensar, es transcribir, cuadrar y maquetar. Y ya sabes que nadie audita el archivo antes
-          de que las cifras entren a la lámina.</p>
-        <p>Mándame un juego de estados financieros tuyo, o descríbeme el proceso, y te digo qué parte de
-          esto aplica tal cual, qué parte hay que adaptar a tu sector y tu plan de cuentas, y qué no se
-          puede automatizar. Si la respuesta es que no te sirve, te lo digo ahí.</p>
+      <section class="sub-seccion">
         <div class="proyecto-links">
-          <a href="../index.html#contact" class="btn-demo">Conversemos <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
           <a href="index.html" class="btn-repo">Ver los cinco flujos <i class="bi bi-grid" aria-hidden="true"></i></a>
+          <a href="../index.html#proyectos" class="btn-repo">Ver mis proyectos <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
         </div>
       </section>
     </article>
@@ -374,6 +366,7 @@
 
   <footer id="footer" class="sub-footer">
     <div class="container">
+      <div class="sub-footer-links"><a href="../assets/docs/cv-francisco-guerrero.pdf">CV en PDF</a> · <a href="https://www.linkedin.com/in/fguerrerol01/" target="_blank" rel="me noopener">LinkedIn</a> · <a href="https://github.com/Fjgl96" target="_blank" rel="me noopener">GitHub</a> · <a href="mailto:fguerrerolopez@udesa.edu.ar">Correo</a></div>
       <div class="copyright">&copy; <strong><span>Francisco Guerrero López</span></strong></div>
       <div class="credits"><span lang="en">Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a></span></div>
     </div>

@@ -633,6 +633,7 @@ h3.paper-sub, h4.paper-sub, .paper-sub {
   text-decoration: none;
   transition: border-color .3s, box-shadow .3s, transform .3s;
 }
+.especial-card + .especial-card { margin-top: 12px; }
 .especial-card:hover {
   border-color: #c3e8fa;
   box-shadow: 0 10px 26px rgba(20, 157, 221, .12);
