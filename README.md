@@ -8,7 +8,7 @@ El sitio se publica en **https://fjgl96.github.io/**. Todas las URL absolutas
 
 ## Publicar
 
-Settings → Pages → Source: *Deploy from a branch*, rama `main`, carpeta `/ (root)`.
+Settings → Pages → Source: *Deploy from a branch*, rama `claude/agents-panel-portfolio-fxsk5s` (la rama por defecto), carpeta `/ (root)`.
 El archivo `.nojekyll` evita que Jekyll procese los assets.
 
 ## Estructura

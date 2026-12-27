@@ -1,0 +1,38 @@
+# Francisco Guerrero López, CFA
+
+> Profesional de finanzas en Lima, Perú: planeamiento financiero, control de gestión y valuación, con automatización en Python, SQL, Power BI e IA. CFA charterholder, M.A. en Economía (Universidad de San Andrés) e ingeniero mecatrónico (Universidad Nacional de Piura). Cofundador y CTPO de GFA Prep, la plataforma de práctica de Good Finance.
+
+Nombre completo: Francisco Jesús Guerrero López. GitHub: Fjgl96. LinkedIn: https://www.linkedin.com/in/fguerrerol01/
+
+## Resumen en inglés
+
+Francisco Guerrero López, CFA, is a Lima-based finance professional working in financial planning and analysis (FP&A), management control and valuation, with automation in Python, SQL, Power BI and AI. He holds the CFA charter (2026, Level III in the Private Markets pathway), an M.A. in Economics from Universidad de San Andrés (Argentina) and a degree in Mechatronics Engineering from Universidad Nacional de Piura (Peru). He co-founded GFA Prep, Good Finance's practice platform with a Socratic AI tutor, and co-authored the working paper "Banks or Fintechs? A Roadmap for Regulation" (RedNIE WP 327) with Paula Margaretic, Lucía Quesada and Federico Sturzenegger.
+
+## Experiencia
+
+- YCC Solutions, consultora en finanzas corporativas (nov. 2025 a la actualidad): Especialista en Planeamiento Financiero y Control de Gestión. Modelos de tres estados financieros, presupuesto y forecast, seguimiento real vs. plan y evaluación de proyectos inmobiliarios.
+- Good Finance, escuela de finanzas (en paralelo): Director de Contenido y Educación Financiera; cofundador y CTPO de GFA Prep.
+- Pro-Premix Nutrición S.A.C., importadora y distribuidora de nutrición y salud animal (dic. 2023 a oct. 2025): Coordinador de Finanzas y Tesorería. Presupuesto, forecast, flujo de caja, rentabilidad por cliente, crédito de más de 300 clientes empresariales y automatización de reportería.
+- Karwa Capital S.A.C. (jun. 2022 a dic. 2023): Analista de Riesgo. Plataforma de admisión de riesgo de crédito: credit scoring, pruebas de estrés y pérdida esperada.
+- Efferent Health (dic. 2019 a jul. 2020): Software Engineering Intern.
+
+## Formación y credenciales
+
+- CFA charterholder, CFA Institute (2026).
+- M.A. en Economía, Universidad de San Andrés, Argentina.
+- Programa QUANT de Finanzas Cuantitativas, Universidad del CEMA (programa ejecutivo, 2022).
+- Ingeniero Mecatrónico, Universidad Nacional de Piura (titulado en 2021).
+- FMVA (2025), FPAP (2026) y AIFP (2026), Corporate Finance Institute.
+
+## Páginas principales
+
+- [Portada y CV](https://fjgl96.github.io/): perfil, proyectos, experiencia y contacto.
+- [CV en PDF](https://fjgl96.github.io/assets/docs/cv-francisco-guerrero.pdf)
+- [GFA Prep](https://fjgl96.github.io/proyectos/goodfinance-academy.html): plataforma de práctica de finanzas con tutor de IA, en piloto.
+- [Laboratorio de Planeamiento Financiero](https://fjgl96.github.io/proyectos/lab-planeamiento.html): presupuesto por escenarios con simulación Monte Carlo.
+- [XLRisk](https://fjgl96.github.io/proyectos/xlrisk.html): fork open source de un complemento de Monte Carlo para Excel.
+- [Complementos GLM para Excel y PowerPoint](https://fjgl96.github.io/proyectos/complementos-glm.html)
+- [Panel Minero](https://fjgl96.github.io/proyectos/panel-minero.html)
+- [Laboratorio de Costo de Capital](https://fjgl96.github.io/proyectos/wacc-lab.html)
+- [Banks or Fintechs? A Roadmap for Regulation](https://fjgl96.github.io/research/banks-fintechs.html)
+- [Automatización financiera](https://fjgl96.github.io/agentes/index.html)
