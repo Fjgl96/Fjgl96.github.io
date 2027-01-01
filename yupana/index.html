@@ -119,20 +119,10 @@ h3.sub{margin-top:30px;font-weight:700}
 .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:18px}
 .road div{border-top:4px solid var(--pp);padding-top:10px}
 .road p{color:var(--mut);margin:0}
-.about{--papel:light-dark(#f6efe0,#15130e);background-color:var(--papel);background-image:linear-gradient(90deg,var(--papel) 0%,var(--papel) 52%,color-mix(in srgb,var(--papel) 35%,transparent) 78%,color-mix(in srgb,var(--papel) 10%,transparent) 100%),url("img/guaman-poma-contador.jpg");background-repeat:no-repeat;background-position:right center;background-size:auto 100%;min-height:560px}
-:root[data-theme=light] .about{--papel:#f6efe0}:root[data-theme=dark] .about{--papel:#15130e}
+.about{--papel:#15130e;color:#ece6d6;background-color:var(--papel);background-image:linear-gradient(90deg,var(--papel) 0%,var(--papel) 52%,color-mix(in srgb,var(--papel) 35%,transparent) 78%,color-mix(in srgb,var(--papel) 10%,transparent) 100%),url("img/guaman-poma-contador.jpg");background-repeat:no-repeat;background-position:right center;background-size:auto 100%;min-height:560px}
+.about a{color:#f3ead2}.about .credito{color:#b8ae98}
 .about .cols{max-width:62%}
 .about .in{position:relative}
-.about{position:relative;isolation:isolate}
-.about .cols,.about h2,.credito{position:relative}
-@media (prefers-color-scheme:light){
-:root:not([data-theme=dark]) .about{background-image:none}
-:root:not([data-theme=dark]) .about::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:28px;bottom:28px;right:max(4vw,16px);width:min(36%,470px);background:url("img/guaman-poma-contador-fundido.webp") center/contain no-repeat;mix-blend-mode:multiply}
-}
-:root[data-theme=light] .about{background-image:none}
-:root[data-theme=light] .about::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:28px;bottom:28px;right:max(4vw,16px);width:min(36%,470px);background:url("img/guaman-poma-contador-fundido.webp") center/contain no-repeat;mix-blend-mode:multiply}
-@media(max-width:860px){:root[data-theme=light] .about::before{top:0;bottom:0;left:0;right:0;width:auto;opacity:.16;background-size:cover}}
-@media(max-width:860px) and (prefers-color-scheme:light){:root:not([data-theme=dark]) .about::before{top:0;bottom:0;left:0;right:0;width:auto;opacity:.16;background-size:cover}}
 .credito{font-size:13px;color:var(--mut);margin-top:22px;max-width:62%}
 @media(max-width:860px){.about{background-image:linear-gradient(color-mix(in srgb,var(--papel) 90%,transparent),color-mix(in srgb,var(--papel) 90%,transparent)),url("img/guaman-poma-contador.jpg");background-size:cover;background-position:center}.about .cols,.credito{max-width:none}}
 .about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:20px}
