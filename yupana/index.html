@@ -120,16 +120,27 @@ h3.sub{margin-top:30px;font-weight:700}
 .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:18px}
 .road div{border-top:4px solid var(--pp);padding-top:10px}
 .road p{color:var(--mut);margin:0}
-.about{--papel:#15130e;color:#ece6d6;background:#15130e;position:relative;isolation:isolate;min-height:560px}
-.about::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:0;bottom:0;right:0;width:min(50%,660px);background:url("img/guaman-poma-fundido.webp") right center/auto 100% no-repeat}
-.about a{color:#f3ead2}.about .credito{color:#b8ae98}
-.about .cols{max-width:62%}
-.about .in{position:relative}
-.about h2,.about .cols,.credito{position:relative}
-.credito{font-size:13px;color:var(--mut);margin-top:22px;max-width:62%}
-@media(max-width:860px){.about::before{left:0;width:auto;opacity:.16;background-size:cover;background-position:center}.about .cols,.credito{max-width:none}}
-.about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:20px}
 .marca{margin-bottom:12px}
+.about{--f1:#0b3024;--f2:#103d2d;--oro:#d4b978;--marfil:#f5f1e5;background:linear-gradient(160deg,var(--f1) 0%,var(--f1) 55%,var(--f2) 100%);color:#e4efe9;border-top:1px solid rgba(212,185,120,.28);border-bottom:1px solid rgba(212,185,120,.28)}
+.about-grid{display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about .ceja{display:flex;align-items:center;gap:12px;margin:0 0 18px;color:var(--oro);font-size:13.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.about .ceja svg{flex:none;border-radius:8px}
+.about h2{color:#fff;font-size:clamp(32px,4.2vw,52px);line-height:1.08;margin:0 0 28px;letter-spacing:-.01em}
+.about .ideas{display:grid;gap:0;max-width:640px}
+.about .idea{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;padding:20px 0;border-top:1px solid rgba(212,185,120,.32)}
+.about .idea:last-child{border-bottom:1px solid rgba(212,185,120,.32)}
+.about .idea .num{grid-row:1/span 4;font-family:"Space Grotesk";font-weight:600;font-size:15px;color:var(--oro);padding-top:3px}
+.about .idea h3{margin:0 0 6px;color:#fff;font-size:19px}
+.about .idea p{margin:0;color:#e4efe9}
+.about .idea .nombre{color:var(--marfil);font-weight:600;margin-bottom:4px}
+.about .redes{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px!important}
+.about .redes a{color:#a8d5ba;text-decoration:none;border:1px solid rgba(168,213,186,.55);border-radius:999px;padding:4px 14px;font-size:14.5px;font-weight:600}
+.about .redes a:hover{background:rgba(168,213,186,.12)}
+.about a:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.about-dibujo{margin:0;display:flex;flex-direction:column;align-items:center}
+.about-dibujo img{display:block;width:100%;max-width:470px;height:auto;filter:saturate(.92)}
+.about .credito{margin:10px 0 0;max-width:470px;font-size:12.5px;line-height:1.5;color:#b3cabd}
+@media(max-width:860px){.about-grid{grid-template-columns:minmax(0,1fr)}.about-dibujo img{max-width:300px}.about .ideas{max-width:none}}
 .tech .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:16px}
 .pordentro{margin-top:22px;border:2px solid var(--line);border-radius:10px;padding:14px 18px}
 .pordentro>p{color:var(--ink)}
@@ -310,21 +321,34 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
   <details><summary>¿En qué computadoras funciona?</summary><p>En Windows, con Excel, PowerPoint o Word de Microsoft 365 de escritorio. No funciona en Mac ni en Office web.</p></details>
   <details><summary>¿Necesito saber programar?</summary><p>No. El instalador deja todo listo y el panel te pide tu proveedor y tu key la primera vez. Solo necesitas una cuenta en un proveedor de IA, o un modelo en tu PC.</p></details>
 </div></section>
-<section class="band about" id="acerca"><div class="in">
-  <h2>Acerca de Yupana</h2>
-  <div class="cols">
-    <div>
-      <div class="marca"><svg width="84" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yupana"><rect x="1" y="1" width="62" height="62" rx="10" fill="#0e6b3a"/><rect x="6.00" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="11.38" cy="11.20" r="3.6" fill="#d24726"/><circle cx="11.38" cy="21.60" r="3.6" fill="#d24726"/><circle cx="11.38" cy="32.00" r="3.6" fill="#d24726"/><circle cx="11.38" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><circle cx="11.38" cy="52.80" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="19.75" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="25.12" cy="21.60" r="3.6" fill="#d24726"/><circle cx="25.12" cy="32.00" r="3.6" fill="#d24726"/><circle cx="25.12" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="33.50" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="38.88" cy="26.80" r="3.6" fill="#d24726"/><circle cx="38.88" cy="37.20" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="47.25" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="52.62" cy="32.00" r="3.6" fill="#d24726"/></svg></div>
-      <h3>El nombre</h3>
-      <p>La yupana (se dice yu-PA-na) era el tablero de cuentas de los incas: casillas donde se contaba con semillas o piedras. En la <em>Nueva corónica y buen gobierno</em>, hacia 1615, Guamán Poma de Ayala dibujó al contador mayor con un quipu en las manos y una yupana a sus pies. El logo toma ese tablero. Una hoja de cálculo es, en el fondo, lo mismo: casillas que guardan cuentas.</p>
-    </div>
-    <div>
-      <h3>El creador</h3>
-      <p>Francisco Guerrero, ingeniero mecatrónico y economista (M.A. en Economía, Universidad de San Andrés) y CFA charterholder. Trabaja en finanzas corporativas en Lima: planeamiento, control, tesorería y evaluación de inversiones. Construyó Yupana con los modelos y revisiones que hace en su día a día.</p>
-      <p><a href="https://www.linkedin.com/in/fguerrerol01">LinkedIn</a> · <a href="https://github.com/Fjgl96">GitHub</a></p>
+<section class="band about" id="acerca" aria-labelledby="acerca-titulo"><div class="in about-grid">
+  <div class="about-texto">
+    <p class="ceja"><svg width="40" height="40" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="10" fill="#0e6b3a"/><rect x="6.00" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="11.38" cy="11.20" r="3.6" fill="#d24726"/><circle cx="11.38" cy="21.60" r="3.6" fill="#d24726"/><circle cx="11.38" cy="32.00" r="3.6" fill="#d24726"/><circle cx="11.38" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><circle cx="11.38" cy="52.80" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="19.75" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="25.12" cy="21.60" r="3.6" fill="#d24726"/><circle cx="25.12" cy="32.00" r="3.6" fill="#d24726"/><circle cx="25.12" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="33.50" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="38.88" cy="26.80" r="3.6" fill="#d24726"/><circle cx="38.88" cy="37.20" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="47.25" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="52.62" cy="32.00" r="3.6" fill="#d24726"/></svg><span>Acerca de Yupana</span></p>
+    <h2 id="acerca-titulo">Tecnología de hoy.<br>Una historia de siglos.</h2>
+    <div class="ideas">
+      <div class="idea">
+        <span class="num" aria-hidden="true">01</span>
+        <h3>El origen</h3>
+        <p>La yupana (se dice yu-PA-na) era un instrumento de cálculo de los incas: un tablero de casillas donde se contaban cantidades con semillas o piedras. Mucho antes de las hojas de cálculo, en los Andes ya se ordenaban cuentas por casillas. Hacia 1615, Felipe Guamán Poma de Ayala dibujó al contador mayor con un quipu en las manos y una yupana a sus pies. Nuestro logo toma ese tablero, porque una hoja de cálculo es, en el fondo, lo mismo: casillas que guardan cuentas.</p>
+      </div>
+      <div class="idea">
+        <span class="num" aria-hidden="true">02</span>
+        <h3>El propósito</h3>
+        <p>Yupana nace en Perú con una convicción: la inteligencia artificial avanzada debería estar al alcance de cualquier estudiante, profesional o institución. Es gratuita, de código abierto y funciona con distintos proveedores de IA, así que cada persona elige su modelo y controla lo que gasta.</p>
+      </div>
+      <div class="idea">
+        <span class="num" aria-hidden="true">03</span>
+        <h3>El creador</h3>
+        <p class="nombre">Francisco Guerrero, CFA</p>
+        <p>Ingeniero mecatrónico, M.A. en Economía por la Universidad de San Andrés y CFA charterholder. Trabaja en finanzas corporativas: planeamiento financiero, control de gestión, tesorería y evaluación de inversiones. Creó Yupana para unir finanzas, tecnología e inteligencia artificial y acercar herramientas avanzadas de productividad a más personas.</p>
+        <p class="redes"><a href="https://www.linkedin.com/in/fguerrerol01">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/Fjgl96">GitHub <span aria-hidden="true">↗</span></a></p>
+      </div>
     </div>
   </div>
-  <p class="credito">Dibujo de fondo: Felipe Guamán Poma de Ayala, <em>Nueva corónica y buen gobierno</em> (hacia 1615), página 360 [362], «Contador mayor i tesorero». Det Kongelige Bibliotek, Copenhague. Dominio público.</p>
+  <figure class="about-dibujo">
+    <img src="img/guaman-poma-acerca.webp" width="716" height="1046" loading="lazy" decoding="async" alt="Dibujo de Guamán Poma de Ayala: el contador mayor sostiene un quipu y a sus pies hay una yupana, un tablero de casillas con semillas">
+    <figcaption class="credito">Felipe Guamán Poma de Ayala, <em>Nueva corónica y buen gobierno</em> (hacia 1615), página 360 [362], «Contador mayor i tesorero». Det Kongelige Bibliotek, Copenhague. Dominio público.</figcaption>
+  </figure>
 </div></section>
 <section class="band tech" id="tecnico"><div class="in">
   <h2>Zona técnica</h2>
