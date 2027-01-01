@@ -74,6 +74,12 @@ nav a{text-decoration:none;font-size:14.5px;opacity:.92}nav a:hover,nav a:focus-
 .card .tag.pp{background:var(--pp)}
 .card .tag.wd{background:var(--wd)}
 .nota{margin-top:18px;font-weight:600}
+.card .tag.br{background:#5b3a8c}
+.ej{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.ej .card{background:var(--bg)}
+.ej .pide{font-weight:600;color:var(--ink);margin:0 0 8px}
+.calidad{margin-top:18px}
+@media(max-width:860px){.ej{grid-template-columns:minmax(0,1fr)}}
 .apps{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 18px}
 .ap{font-size:14px;font-weight:600;padding:3px 10px;border-radius:5px;background:#fff}
 .ap.x{color:var(--xl2)}.ap.p{color:var(--pp)}.ap.w{color:var(--wd)}
@@ -111,13 +117,6 @@ h3.sub{margin-top:30px;font-weight:700}
 .cta code{background:rgba(255,255,255,.15);padding:1px 5px;border-radius:4px}
 .req{border:2px solid rgba(255,255,255,.6);border-radius:10px;padding:18px}
 .req dt{font-weight:600}.req dd{margin:0 0 10px;color:#d7eadf}
-.bench .bars{display:grid;gap:10px;margin-top:18px;max-width:900px}
-.bar{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr) 70px;gap:12px;align-items:center}
-.bar .tr{height:22px;background:var(--soft);border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.bar .tr i{display:block;height:100%;background:var(--ok)}
-.bar .n{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
-.total{display:flex;gap:16px;align-items:baseline;margin-top:6px}
-.total strong{font-family:"Space Grotesk";font-size:56px;line-height:1;color:var(--ok)}
 .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:18px}
 .road div{border-top:4px solid var(--pp);padding-top:10px}
 .road p{color:var(--mut);margin:0}
@@ -204,7 +203,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 <section class="band stats" aria-label="Yupana en cifras"><div class="in">
   <div><strong>3</strong><span>aplicaciones: Excel, PowerPoint y Word</span></div>
   <div><strong>$0</strong><span>para siempre, sin planes ni cuenta</span></div>
-  <div><strong>211/213</strong><span>casos resueltos en el banco de pruebas</span></div>
+  <div><strong>200+</strong><span>casos de prueba antes de cada versión</span></div>
   <div><strong>MIT</strong><span>código abierto completo</span></div>
 </div></section>
 <section class="band" id="como"><div class="in">
@@ -250,11 +249,16 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
     <div class="card"><span class="tag wd">Word</span><h3>Redacta, resume y revisa</h3><p>Redacta secciones con los estilos de Word, resume, cambia el tono, revisa ortografía y estilo, y responde preguntas citando tu documento. Si una cifra cambia al reescribir, te avisa.</p></div>
   </div>
 </div></section>
-<section class="band bench alt" id="medido"><div class="in">
-  <h2>Medido, no supuesto</h2>
-  <p>Cada cambio en el agente se mide contra un banco de casos antes de entrar. Si suena mejor pero mide peor, no entra. Resultado de la v0.13.0 con GLM-5.4, tres repeticiones por caso, 12 de diciembre de 2026:</p>
-  <div class="total"><strong>211 de 213</strong><span>casos resueltos en Excel. PowerPoint y Word tienen sus propios bancos de casos.</span></div>
-  <div class="bars" id="bars"></div>
+<section class="band alt practica" id="practica"><div class="in">
+  <h2>Lo que hace en la práctica</h2>
+  <p>Un pedido y lo que recibes a cambio, en cada aplicación.</p>
+  <div class="ej">
+    <div class="card"><span class="tag">Excel</span><p class="pide">«Revisa este modelo antes de que lo vea el comité.»</p><p>Deja una hoja con cada hallazgo, la celda que lo prueba (por ejemplo, una fórmula que rompe el patrón de su fila) y qué debe cumplirse para darlo por resuelto. Si le pides corregirlo, un verificador aparte vuelve a leer las celdas antes de marcarlo como hecho.</p></div>
+    <div class="card"><span class="tag pp">PowerPoint</span><p class="pide">«Prepara los resultados del trimestre para una diapositiva.»</p><p>Arma en Excel el paquete de cifras y, con «Enviar a PowerPoint», llega como borrador de diapositiva. Editas el título y los puntos y la insertas editable. Las cifras salen del libro, nadie las vuelve a tipear.</p></div>
+    <div class="card"><span class="tag wd">Word</span><p class="pide">«Pasa este párrafo a tono ejecutivo.»</p><p>Te muestra la versión nueva como borrador y reemplaza el texto solo cuando tú lo confirmas. Si al reescribir una cifra cambió o se perdió, te avisa cuál.</p></div>
+    <div class="card"><span class="tag br">Navegador</span><p class="pide">«Resume esta noticia.»</p><p>Viñetas con citas literales de la página, y cada cita trae «Ir a la cita» para ubicarla. Las citas que no están tal cual en la página se descartan. Es una extensión para <a href="https://github.com/Fjgl96/glm-browser">Chrome y Edge</a>.</p></div>
+  </div>
+  <p class="calidad">Cada cambio pasa por más de 200 casos de prueba antes de publicarse. <a href="https://github.com/Fjgl96/glm-excel#medido-no-supuesto">Ver el detalle en GitHub</a>.</p>
 </div></section>
 <section class="band cost" id="costo"><div class="in">
   <h2>Yupana no cuesta. El modelo lo pones tú.</h2>
@@ -347,14 +351,8 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 
 <footer class="band" style="padding-block:24px"><div class="in">
   <span>© 2027 Francisco Guerrero · Hecho en Lima · Licencia MIT</span>
-  <span><a href="https://github.com/Fjgl96/glm-excel">Excel en GitHub</a> · <a href="https://github.com/Fjgl96/glm-word">Word en GitHub</a> · <a href="https://github.com/Fjgl96/glm-ppt">PowerPoint en GitHub</a> · <a href="#inicio">Volver arriba</a></span>
+  <span><a href="https://github.com/Fjgl96/glm-excel">Excel en GitHub</a> · <a href="https://github.com/Fjgl96/glm-word">Word en GitHub</a> · <a href="https://github.com/Fjgl96/glm-ppt">PowerPoint en GitHub</a> · <a href="https://github.com/Fjgl96/glm-browser">Navegador en GitHub</a> · <a href="#inicio">Volver arriba</a></span>
 </div></footer>
 
-<script>
-{
-  const data=[["Construir",35,36],["Corregir",21,21],["Revisar",21,21],["Perú",18,18],["Excel",42,42],["Entre libros",15,15],["Criterio",59,60]];
-  document.getElementById('bars').innerHTML=data.map(([k,a,t])=>`<div class="bar"><span>${k}</span><div class="tr"><i style="width:${(a/t*100).toFixed(1)}%"></i></div><span class="n">${a}/${t}</span></div>`).join('');
-}
-</script>
 </body>
 </html>

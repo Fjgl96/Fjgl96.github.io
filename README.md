@@ -20,7 +20,7 @@ proyectos/                 Una sub-página por proyecto
   lab-planeamiento.html    Laboratorio de Planeamiento Financiero
   goodfinance-academy.html Plataforma de práctica de Good Finance (tutor de IA)
   xlrisk.html              Fork de XLRisk (Monte Carlo en Excel)
-  complementos-glm.html    Complementos GLM para Excel y PowerPoint
+  complementos-glm.html    Yupana (Excel, PowerPoint, Word y navegador)
   portfolio-suite.html     En desarrollo
   panel-minero.html
   wacc-lab.html            Laboratorio de Costo de Capital (Good Finance)

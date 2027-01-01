@@ -31,7 +31,7 @@ Francisco Guerrero López, CFA, is a Lima-based finance professional working in 
 - [GFA Prep](https://fjgl96.github.io/proyectos/goodfinance-academy.html): plataforma de práctica de finanzas con tutor de IA, en piloto.
 - [Laboratorio de Planeamiento Financiero](https://fjgl96.github.io/proyectos/lab-planeamiento.html): presupuesto por escenarios con simulación Monte Carlo.
 - [XLRisk](https://fjgl96.github.io/proyectos/xlrisk.html): fork open source de un complemento de Monte Carlo para Excel.
-- [Complementos GLM para Excel y PowerPoint](https://fjgl96.github.io/proyectos/complementos-glm.html)
+- [Yupana](https://fjgl96.github.io/yupana/): asistentes de IA gratis y de código abierto para Excel, PowerPoint, Word y el navegador, con el modelo que tú elijas. [Caso](https://fjgl96.github.io/proyectos/complementos-glm.html)
 - [Panel Minero](https://fjgl96.github.io/proyectos/panel-minero.html)
 - [Laboratorio de Costo de Capital](https://fjgl96.github.io/proyectos/wacc-lab.html)
 - [Banks or Fintechs? A Roadmap for Regulation](https://fjgl96.github.io/research/banks-fintechs.html)
