@@ -34,7 +34,7 @@ a{color:inherit}
 .in{max-width:1240px;margin:0 auto}
 nav{position:sticky;top:0;z-index:5;background:var(--xl2);color:#fff;padding:10px max(5vw,16px)}
 nav .in{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-nav b{font-family:"Space Grotesk";font-size:20px;margin-right:auto;display:flex;align-items:center;gap:8px}
+nav b{font-family:"Space Grotesk";font-size:20px;margin-right:auto;display:flex;align-items:center;gap:8px;flex:none;white-space:nowrap}
 nav a{text-decoration:none;font-size:14.5px;opacity:.92}nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 .hero{background:var(--xl);color:#fff}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
@@ -96,6 +96,13 @@ nav a{text-decoration:none;font-size:14.5px;opacity:.92}nav a:hover,nav a:focus-
 .row p{margin:0;color:var(--mut)}
 .who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;margin-top:20px}
 .who h3{border-bottom:3px solid var(--pp);padding-bottom:6px}
+.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:16px}
+.mv>div{border-left:5px solid var(--xl);padding:4px 0 4px 16px}
+.mv p{font-size:18px}
+h3.sub{margin-top:30px;font-weight:700}
+.impl{margin-top:30px;border:2px solid var(--line);border-radius:8px;padding:18px 20px}
+.impl ol{margin:6px 0 12px;padding-left:20px}.impl li{margin-bottom:6px}
+@media(max-width:860px){.mv{grid-template-columns:minmax(0,1fr)}}
 .cta{background:var(--xl2);color:#fff}
 .cta .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
 .cta ol{margin:0;padding-left:22px}.cta li{margin-bottom:10px}
@@ -140,6 +147,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 
 <nav><div class="in">
   <b><svg width="26" height="26" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="1" y="1" width="62" height="62" rx="10" fill="#0e6b3a"/><rect x="6.00" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="11.38" cy="11.20" r="3.6" fill="#d24726"/><circle cx="11.38" cy="21.60" r="3.6" fill="#d24726"/><circle cx="11.38" cy="32.00" r="3.6" fill="#d24726"/><circle cx="11.38" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><circle cx="11.38" cy="52.80" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="19.75" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="25.12" cy="21.60" r="3.6" fill="#d24726"/><circle cx="25.12" cy="32.00" r="3.6" fill="#d24726"/><circle cx="25.12" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="33.50" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="38.88" cy="26.80" r="3.6" fill="#d24726"/><circle cx="38.88" cy="37.20" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="47.25" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="52.62" cy="32.00" r="3.6" fill="#d24726"/></svg>Yupana</b>
+  <a href="#mision">Misión</a>
   <a href="#como">Cómo funciona</a>
   <a href="#caracteristicas">Características</a>
   <a href="#costo">Costo</a>
@@ -204,12 +212,27 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
   </div>
 </div></section>
 
-<section class="band alt" id="para-quien"><div class="in">
-  <h2>Para quién es</h2>
+<section class="band alt" id="mision"><div class="in">
+  <h2>Misión, visión y aplicación</h2>
+  <div class="mv">
+    <div><h3>Misión</h3><p>Que cualquier persona que trabaja con números en la región use IA dentro de Excel, PowerPoint y Word, sin pagar una licencia en dólares ni depender de un solo proveedor.</p></div>
+    <div><h3>Visión</h3><p>Que un colegio, una universidad o una entidad pública pueda dar IA a cientos de personas con un modelo que elige, paga y controla, y que esas personas aprendan a usarla con criterio en su trabajo de todos los días.</p></div>
+  </div>
+  <h3 class="sub">Dónde se aplica</h3>
   <div class="who">
-    <div><h3>Analistas y estudiantes de finanzas</h3><p>La misma ayuda que usan los equipos grandes para armar y revisar modelos, sin pagar una licencia.</p></div>
-    <div><h3>Pymes y contadores</h3><p>Flujos, presupuestos y cálculos laborales del Perú dentro del Excel que ya usan todos los días.</p></div>
-    <div><h3>Equipos con su propia infraestructura</h3><p>Quienes no pueden mandar sus datos a un servicio ajeno eligen su proveedor o corren el modelo en casa.</p></div>
+    <div><h3>Universidades e institutos</h3><p>Los laboratorios de cómputo usan Yupana con un solo proveedor o un servidor propio, sin pago por alumno. El código es abierto y se adapta a cada curso de finanzas, contabilidad o economía.</p></div>
+    <div><h3>Colegios</h3><p>Docentes y alumnos practican IA en Word y Excel con el modelo que elige el colegio y con un gasto que el colegio fija.</p></div>
+    <div><h3>Estado y entidades públicas</h3><p>Los datos van solo al proveedor que la entidad autoriza, o no salen de su red si corre el modelo en sus servidores. El código se puede auditar y no hay licencias.</p></div>
+    <div><h3>Profesionales y pymes</h3><p>Analistas, contadores y estudiantes lo usan con su propia key o con un modelo en su PC: la ayuda que usan los equipos grandes, sin licencia.</p></div>
+  </div>
+  <div class="impl">
+    <h3>Cómo lo implementa una institución</h3>
+    <ol>
+      <li><strong>Elige el modelo:</strong> un proveedor con una key institucional y saldo que la institución recarga, o un servidor propio compatible con la API de OpenAI.</li>
+      <li><strong>Instala Yupana</strong> en las PCs con Windows y Office de escritorio.</li>
+      <li><strong>Conecta cada panel</strong> a ese modelo. La institución decide qué modelo se usa y cuánto se gasta.</li>
+    </ol>
+    <p>¿Quieres llevarlo a tu institución? <a href="https://www.linkedin.com/in/fguerrerol01">Escríbeme por LinkedIn</a>.</p>
   </div>
 </div></section>
 <section class="band" id="caracteristicas"><div class="in">
@@ -270,10 +293,6 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
       <div class="marca"><svg width="84" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yupana"><rect x="1" y="1" width="62" height="62" rx="10" fill="#0e6b3a"/><rect x="6.00" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="11.38" cy="11.20" r="3.6" fill="#d24726"/><circle cx="11.38" cy="21.60" r="3.6" fill="#d24726"/><circle cx="11.38" cy="32.00" r="3.6" fill="#d24726"/><circle cx="11.38" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><circle cx="11.38" cy="52.80" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="19.75" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="25.12" cy="21.60" r="3.6" fill="#d24726"/><circle cx="25.12" cy="32.00" r="3.6" fill="#d24726"/><circle cx="25.12" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="33.50" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="38.88" cy="26.80" r="3.6" fill="#d24726"/><circle cx="38.88" cy="37.20" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="47.25" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="52.62" cy="32.00" r="3.6" fill="#d24726"/></svg></div>
       <h3>El nombre</h3>
       <p>La yupana (se dice yu-PA-na) era el tablero de cuentas de los incas: casillas donde se contaba con semillas o piedras. En la <em>Nueva corónica y buen gobierno</em>, hacia 1615, Guamán Poma de Ayala dibujó al contador mayor con un quipu en las manos y una yupana a sus pies. El logo toma ese tablero. Una hoja de cálculo es, en el fondo, lo mismo: casillas que guardan cuentas.</p>
-    </div>
-    <div>
-      <h3>La visión</h3>
-      <p>Las herramientas de IA para finanzas suelen venir con una suscripción en dólares y un modelo fijo, y mucha gente de la región se queda fuera. Yupana es gratis y abierta: la conectas al proveedor que ya usas o que puedes pagar, o a un modelo en tu propia PC. La idea no es cobrar por la herramienta, es que el acceso no dependa del presupuesto.</p>
     </div>
     <div>
       <h3>El creador</h3>
