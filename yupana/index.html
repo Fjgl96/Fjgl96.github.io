@@ -119,12 +119,14 @@ h3.sub{margin-top:30px;font-weight:700}
 .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:18px}
 .road div{border-top:4px solid var(--pp);padding-top:10px}
 .road p{color:var(--mut);margin:0}
-.about{--papel:#15130e;color:#ece6d6;background-color:var(--papel);background-image:linear-gradient(90deg,#15130e 0%,#15130e 55%,rgba(21,19,14,.75) 66%,rgba(21,19,14,.3) 80%,rgba(21,19,14,.08) 100%),url("img/guaman-poma-contador.jpg");background-repeat:no-repeat;background-position:right center;background-size:auto 100%;min-height:560px}
+.about{--papel:#15130e;color:#ece6d6;background:#15130e;position:relative;isolation:isolate;min-height:560px}
+.about::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:0;bottom:0;right:0;width:min(50%,660px);background:url("img/guaman-poma-fundido.webp") right center/auto 100% no-repeat}
 .about a{color:#f3ead2}.about .credito{color:#b8ae98}
 .about .cols{max-width:62%}
 .about .in{position:relative}
+.about h2,.about .cols,.credito{position:relative}
 .credito{font-size:13px;color:var(--mut);margin-top:22px;max-width:62%}
-@media(max-width:860px){.about{background-image:linear-gradient(rgba(21,19,14,.88),rgba(21,19,14,.88)),url("img/guaman-poma-contador.jpg");background-size:cover;background-position:center}.about .cols,.credito{max-width:none}}
+@media(max-width:860px){.about::before{left:0;width:auto;opacity:.16;background-size:cover;background-position:center}.about .cols,.credito{max-width:none}}
 .about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:20px}
 .marca{margin-bottom:12px}
 .tech .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:16px}
