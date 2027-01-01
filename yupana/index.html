@@ -3,21 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yupana: IA para Excel y PowerPoint con tu propio modelo</title>
-<meta name="description" content="Yupana es un asistente de IA gratis y de código abierto para Excel y PowerPoint que trabaja con el modelo que tú elijas: GLM, DeepSeek, OpenRouter u Ollama. Tu API key y tus archivos se quedan en tu PC.">
+<title>Yupana: IA para Excel, PowerPoint y Word con tu propio modelo</title>
+<meta name="description" content="Yupana es un asistente de IA gratis y de código abierto para Excel, PowerPoint y Word que trabaja con el modelo que tú elijas: GLM, DeepSeek, OpenRouter u Ollama. Tu API key y tus archivos se quedan en tu PC.">
 <link rel="canonical" href="https://fjgl96.github.io/yupana/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2262%22%20height%3D%2262%22%20rx%3D%2210%22%20fill%3D%22%230e6b3a%22/%3E%3Crect%20x%3D%226.00%22%20y%3D%226%22%20width%3D%2210.75%22%20height%3D%2252%22%20rx%3D%222.5%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2211.20%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2221.60%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2232.00%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2242.40%22%20r%3D%223.1%22%20fill%3D%22none%22%20stroke%3D%22%230e6b3a%22%20stroke-width%3D%221.6%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2252.80%22%20r%3D%223.1%22%20fill%3D%22none%22%20stroke%3D%22%230e6b3a%22%20stroke-width%3D%221.6%22/%3E%3Crect%20x%3D%2219.75%22%20y%3D%226%22%20width%3D%2210.75%22%20height%3D%2252%22%20rx%3D%222.5%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2225.12%22%20cy%3D%2221.60%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2225.12%22%20cy%3D%2232.00%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2225.12%22%20cy%3D%2242.40%22%20r%3D%223.1%22%20fill%3D%22none%22%20stroke%3D%22%230e6b3a%22%20stroke-width%3D%221.6%22/%3E%3Crect%20x%3D%2233.50%22%20y%3D%226%22%20width%3D%2210.75%22%20height%3D%2252%22%20rx%3D%222.5%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2238.88%22%20cy%3D%2226.80%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2238.88%22%20cy%3D%2237.20%22%20r%3D%223.1%22%20fill%3D%22none%22%20stroke%3D%22%230e6b3a%22%20stroke-width%3D%221.6%22/%3E%3Crect%20x%3D%2247.25%22%20y%3D%226%22%20width%3D%2210.75%22%20height%3D%2252%22%20rx%3D%222.5%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2252.62%22%20cy%3D%2232.00%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3C/svg%3E">
-<meta property="og:title" content="Yupana: IA para Excel y PowerPoint con tu propio modelo">
-<meta property="og:description" content="Yupana es un asistente de IA gratis y de código abierto para Excel y PowerPoint que trabaja con el modelo que tú elijas: GLM, DeepSeek, OpenRouter u Ollama. Tu API key y tus archivos se quedan en tu PC.">
+<meta property="og:title" content="Yupana: IA para Excel, PowerPoint y Word con tu propio modelo">
+<meta property="og:description" content="Yupana es un asistente de IA gratis y de código abierto para Excel, PowerPoint y Word que trabaja con el modelo que tú elijas: GLM, DeepSeek, OpenRouter u Ollama. Tu API key y tus archivos se quedan en tu PC.">
 <meta property="og:url" content="https://fjgl96.github.io/yupana/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://fjgl96.github.io/yupana/img/yupana-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0c1210);--ink:light-dark(#101418,#e9efeb);--mut:light-dark(#4a5550,#a8b5ae);
 --line:light-dark(#1f2a24,#cfd8d3);--soft:light-dark(#f1f4f2,#16201b);
---xl:#0e6b3a;--xl2:#0a4f2b;--pp:#d24726;--ok:#11843f}
+--xl:#0e6b3a;--xl2:#0a4f2b;--pp:#d24726;--wd:#1f4e9c;--ok:#11843f}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -68,6 +72,11 @@ nav a{text-decoration:none;font-size:14.5px;opacity:.92}nav a:hover,nav a:focus-
 .card p{margin:0;color:var(--mut)}
 .card .tag{display:inline-block;font-size:13px;font-weight:600;color:#fff;background:var(--xl);border-radius:4px;padding:1px 8px;margin-bottom:8px}
 .card .tag.pp{background:var(--pp)}
+.card .tag.wd{background:var(--wd)}
+.nota{margin-top:18px;font-weight:600}
+.apps{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 18px}
+.ap{font-size:14px;font-weight:600;padding:3px 10px;border-radius:5px;background:#fff}
+.ap.x{color:var(--xl2)}.ap.p{color:var(--pp)}.ap.w{color:var(--wd)}
 .cost{background:var(--soft)}
 .rows{display:grid;gap:12px;margin-top:20px}
 .row{display:grid;grid-template-columns:minmax(0,180px) minmax(0,140px) minmax(0,1fr);gap:16px;align-items:center;border-left:6px solid var(--xl);background:var(--bg);padding:14px 18px;border-radius:0 8px 8px 0}
@@ -93,7 +102,12 @@ nav a{text-decoration:none;font-size:14.5px;opacity:.92}nav a:hover,nav a:focus-
 .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:18px}
 .road div{border-top:4px solid var(--pp);padding-top:10px}
 .road p{color:var(--mut);margin:0}
-.about{background:var(--soft)}
+.about{--papel:light-dark(#f6efe0,#15130e);background-color:var(--papel);background-image:linear-gradient(90deg,var(--papel) 0%,var(--papel) 52%,color-mix(in srgb,var(--papel) 35%,transparent) 78%,color-mix(in srgb,var(--papel) 10%,transparent) 100%),url("img/guaman-poma-contador.jpg");background-repeat:no-repeat;background-position:right center;background-size:auto 100%;min-height:560px}
+:root[data-theme=light] .about{--papel:#f6efe0}:root[data-theme=dark] .about{--papel:#15130e}
+.about .cols{max-width:62%}
+.about .in{position:relative}
+.credito{font-size:13px;color:var(--mut);margin-top:22px;max-width:62%}
+@media(max-width:860px){.about{background-image:linear-gradient(color-mix(in srgb,var(--papel) 90%,transparent),color-mix(in srgb,var(--papel) 90%,transparent)),url("img/guaman-poma-contador.jpg");background-size:cover;background-position:center}.about .cols,.credito{max-width:none}}
 .about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:20px}
 .marca{margin-bottom:12px}
 .tech .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:16px}
@@ -108,7 +122,7 @@ details p{margin:8px 0 0;color:var(--mut)}
 .legal ul{padding-left:20px;margin:0}.legal li{margin-bottom:6px;color:var(--mut)}
 footer{background:var(--xl2);color:#d7eadf;font-size:14.5px}
 footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
-@media(max-width:860px){.hero .in,.cta .in{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}nav a{display:none}nav a.k{display:inline}}
+@media(max-width:860px){.hero .in,.cta .in{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}nav .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav a{flex:none}}
 @media(max-width:520px){.body{grid-template-columns:minmax(0,1fr)}.grid{border-right:0;border-bottom:2px solid #185c37}}
 </style>
 </head>
@@ -126,12 +140,13 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 
 <header class="band hero" id="inicio"><div class="in">
   <div>
-    <h1>IA dentro de Excel y PowerPoint, con el modelo que tú elijas.</h1>
-    <p>Yupana arma flujos de caja, revisa modelos financieros y lleva tus cifras a una diapositiva. Tu API key y tus archivos se quedan en tu PC.</p>
+    <h1>IA dentro de Excel, PowerPoint y Word, con el modelo que tú elijas.</h1>
+    <p>Yupana arma y revisa modelos financieros en Excel, lleva tus cifras a una diapositiva y redacta o revisa tus informes en Word. Tu API key y tus archivos se quedan en tu PC.</p>
     <div class="btns">
       <a class="btn p" href="#descargar">Descargar para Windows</a>
-      <a class="btn" href="#caracteristicas">Ver qué hace</a>
+      <a class="btn" href="https://github.com/Fjgl96/glm-excel">Ver el código en GitHub</a>
     </div>
+    <div class="apps" aria-label="Funciona en"><span class="ap x">Excel</span><span class="ap p">PowerPoint</span><span class="ap w">Word</span></div>
     <div class="price"><strong>$0</strong><span>Gratis y de código abierto. Sin suscripción ni cuenta. Solo pagas a tu proveedor lo que usas, o nada si corres un modelo en tu PC.</span></div>
   </div>
   <div>
@@ -165,16 +180,17 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 </div></header>
 
 <section class="band" id="caracteristicas"><div class="in">
-  <h2>Hace el trabajo en tu libro, paso a paso y a la vista</h2>
-  <p>Piensa un paso, cambia algo pequeño, revisa el resultado y sigue. Lo puedes detener cuando quieras y deshacer lo que hizo.</p>
+  <h2>Trabaja en tus archivos, paso a paso y a la vista</h2>
+  <p>Piensa un paso, cambia algo pequeño, revisa el resultado y sigue. Lo puedes detener cuando quieras.</p>
   <div class="feat">
-    <div class="card"><span class="tag">Excel</span><h3>Construye modelos financieros</h3><p>Flujo de caja descontado, tres estados financieros integrados y proyectos inmobiliarios con VAN y TIR, con recetas probadas.</p></div>
-    <div class="card"><span class="tag">Excel</span><h3>Revisa modelos ajenos</h3><p>Como un revisor senior: deja en el libro un backlog con la celda que prueba cada hallazgo, y un verificador aparte comprueba cada arreglo.</p></div>
+    <div class="card"><span class="tag">Excel</span><h3>Construye modelos financieros</h3><p>Flujo de caja descontado, tres estados financieros integrados y proyectos inmobiliarios con VAN y TIR, con fórmulas y no números fijos.</p></div>
+    <div class="card"><span class="tag">Excel</span><h3>Revisa modelos ajenos</h3><p>Deja en el libro un backlog con la celda que prueba cada hallazgo, y un verificador aparte comprueba cada arreglo.</p></div>
     <div class="card"><span class="tag">Excel</span><h3>Analiza archivos y fotos</h3><p>Adjuntas un Excel, CSV, PDF, Word o una captura. Lo procesa con Python en tu PC y lleva el resultado al libro.</p></div>
-    <div class="card"><span class="tag">Excel</span><h3>Busca puntos de quiebre</h3><p>Encuentra con qué valor de una entrada una fórmula llega a su objetivo, como el DSCR de 1.20x, y deja los supuestos como estaban.</p></div>
-    <div class="card"><span class="tag">Excel</span><h3>Sabe de Perú</h3><p>IGV, impuesto a la renta, gratificaciones, CTS y EsSalud bien calculados, y pregunta cuando falta un dato.</p></div>
+    <div class="card"><span class="tag">Excel</span><h3>Sabe de Perú y busca puntos de quiebre</h3><p>IGV, renta, gratificaciones, CTS y EsSalud bien calculados. Encuentra el valor con el que un ratio, como el DSCR de 1.20x, llega a su meta sin mover tus supuestos.</p></div>
     <div class="card"><span class="tag pp">PowerPoint</span><h3>De Excel a la diapositiva</h3><p>Manda el paquete de cifras a PowerPoint sin descargar archivos. Revisas el borrador y lo insertas como diapositiva editable, también en formato de M&amp;A o de estados financieros.</p></div>
+    <div class="card"><span class="tag wd">Word</span><h3>Redacta, resume y revisa</h3><p>Redacta secciones con los estilos de Word, resume, cambia el tono, revisa ortografía y estilo, y responde preguntas citando tu documento. Si una cifra cambia al reescribir, te avisa.</p></div>
   </div>
+  <p class="nota">En las tres, nada se escribe sin que lo veas: los cambios riesgosos piden confirmación y puedes deshacer.</p>
 </div></section>
 
 <section class="band cost" id="costo"><div class="in">
@@ -203,12 +219,12 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
       <li>Descarga <a href="https://github.com/Fjgl96/glm-excel">Yupana para Excel</a> desde GitHub con <strong>Code &gt; Download ZIP</strong>, descomprímelo y abre <strong>Instalar-Yupana.cmd</strong>. Revisa Node.js, instala el certificado de tu PC, crea el acceso directo y abre Excel.</li>
       <li>En el panel, elige tu proveedor, pega tu API key y pulsa <strong>Probar conexión</strong>. La key se guarda solo en tu PC.</li>
     </ol>
-    <p>Para PowerPoint, pon <a href="https://github.com/Fjgl96/glm-ppt">Yupana para PowerPoint</a> en la carpeta de al lado antes de instalar: usa la misma configuración.</p>
+    <p>Yupana para Word viene en la misma descarga, en la carpeta <code>word</code>: ábrelo con <strong>Abrir-Yupana-Word.cmd</strong> y usa la misma key. Para PowerPoint, pon <a href="https://github.com/Fjgl96/glm-ppt">Yupana para PowerPoint</a> en la carpeta de al lado antes de instalar.</p>
     <p>¿Se traba algo? Abre un issue en GitHub y lo vemos.</p>
   </div>
   <dl class="req">
-    <dt>Sistema</dt><dd>Windows con Excel y PowerPoint de Microsoft 365 de escritorio.</dd>
-    <dt>Node.js</dt><dd>18 o superior para Excel, 20.6 o superior para PowerPoint. Si no lo tienes, el instalador ofrece instalarlo.</dd>
+    <dt>Sistema</dt><dd>Windows con Excel, PowerPoint o Word de Microsoft 365 de escritorio.</dd>
+    <dt>Node.js</dt><dd>18 o superior para Excel, 20.6 o superior para PowerPoint y Word. Si no lo tienes, el instalador ofrece instalarlo.</dd>
     <dt>Python 3 con pandas</dt><dd>Opcional, para analizar archivos. Anaconda ya lo trae.</dd>
     <dt>Un modelo</dt><dd>Una API key de tu proveedor, u Ollama en tu PC.</dd>
   </dl>
@@ -217,7 +233,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 <section class="band bench" id="medido"><div class="in">
   <h2>Medido, no supuesto</h2>
   <p>Cada cambio en el agente se mide contra un banco de casos antes de entrar. Si suena mejor pero mide peor, no entra. Resultado de la v0.13.0 con GLM-5.4, tres repeticiones por caso, 12 de diciembre de 2026:</p>
-  <div class="total"><strong>211 de 213</strong><span>casos resueltos en Excel</span></div>
+  <div class="total"><strong>211 de 213</strong><span>casos resueltos en Excel. PowerPoint y Word tienen sus propios bancos de casos.</span></div>
   <div class="bars" id="bars"></div>
 </div></section>
 
@@ -225,6 +241,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
   <h2>Lo que viene</h2>
   <div class="road">
     <div><h3>En la tienda de Microsoft</h3><p>Una versión que se instala desde Office, también en Office web y Mac, sin servidor en tu PC.</p></div>
+    <div><h3>Word en el instalador</h3><p>Que el mismo instalador deje listo Word, con su acceso directo.</p></div>
     <div><h3>Diapositivas desde el chat de Excel</h3><p>Pedir la diapositiva sin cambiar de aplicación.</p></div>
   </div>
 </div></section>
@@ -235,7 +252,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
     <div>
       <div class="marca"><svg width="84" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yupana"><rect x="1" y="1" width="62" height="62" rx="10" fill="#0e6b3a"/><rect x="6.00" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="11.38" cy="11.20" r="3.6" fill="#d24726"/><circle cx="11.38" cy="21.60" r="3.6" fill="#d24726"/><circle cx="11.38" cy="32.00" r="3.6" fill="#d24726"/><circle cx="11.38" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><circle cx="11.38" cy="52.80" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="19.75" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="25.12" cy="21.60" r="3.6" fill="#d24726"/><circle cx="25.12" cy="32.00" r="3.6" fill="#d24726"/><circle cx="25.12" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="33.50" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="38.88" cy="26.80" r="3.6" fill="#d24726"/><circle cx="38.88" cy="37.20" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="47.25" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="52.62" cy="32.00" r="3.6" fill="#d24726"/></svg></div>
       <h3>El nombre</h3>
-      <p>La yupana era el ábaco de los incas: un tablero de casillas donde se llevaban las cuentas con semillas o piedras. Guamán Poma de Ayala la dibujó hacia 1615 a los pies del contador mayor, que sostiene un quipu. El logo toma ese tablero: cuatro columnas con cinco, tres, dos y un hoyo. Una hoja de cálculo es, en el fondo, lo mismo: casillas que guardan cuentas.</p>
+      <p>La yupana era el tablero de cuentas de los incas: casillas donde se contaba con semillas o piedras. En la <em>Nueva corónica y buen gobierno</em>, hacia 1615, Guamán Poma de Ayala dibujó al contador mayor con un quipu en las manos y una yupana a sus pies. El logo toma ese tablero. Una hoja de cálculo es, en el fondo, lo mismo: casillas que guardan cuentas.</p>
     </div>
     <div>
       <h3>La visión</h3>
@@ -247,6 +264,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
       <p><a href="https://www.linkedin.com/in/fguerrerol01">LinkedIn</a> · <a href="https://github.com/Fjgl96">GitHub</a></p>
     </div>
   </div>
+  <p class="credito">Dibujo de fondo: Felipe Guamán Poma de Ayala, <em>Nueva corónica y buen gobierno</em> (hacia 1615), página 360 [362], «Contador mayor i tesorero». Det Kongelige Bibliotek, Copenhague. Dominio público.</p>
 </div></section>
 
 <section class="band tech" id="tecnico"><div class="in">
@@ -274,7 +292,8 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
   <details><summary>¿Puedo usar el GLM Coding Plan?</summary><p>No. Usa la API general de pago por uso de Z.ai: su política de uso no permite el Coding Plan en herramientas como esta.</p></details>
   <details><summary>¿Funciona en Mac o en Excel web?</summary><p>Todavía no. Hoy funciona en Windows con Office de escritorio. La versión para la tienda de Microsoft es la que lo haría posible.</p></details>
   <details><summary>¿Qué datos salen de mi PC?</summary><p>Lo que escribes en el chat, lo que el asistente lee de tu libro para responder y las fotos que adjuntas van a tu proveedor. Los archivos que adjuntas se procesan en tu PC y al modelo le llega lo que Python imprime. Nada pasa por un servidor nuestro: no hay uno.</p></details>
-  <details><summary>¿Es lo mismo que el Asistente GLM?</summary><p>Sí. Yupana es el nuevo nombre del Asistente GLM para Excel y de GLM para PowerPoint.</p></details>
+  <details><summary>¿Es lo mismo que el Asistente GLM?</summary><p>Sí. Yupana es el nuevo nombre del Asistente GLM para Excel y de GLM para PowerPoint, y suma Word.</p></details>
+  <details><summary>¿Necesito saber programar?</summary><p>No. El instalador deja todo listo y el panel te pide tu proveedor y tu key la primera vez. Solo necesitas una cuenta en un proveedor de IA, o un modelo en tu PC.</p></details>
   <details><summary>¿Cómo se pronuncia?</summary><p>Yu-PA-na, con el acento en la segunda sílaba.</p></details>
 </div></section>
 
@@ -284,6 +303,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
     <ul>
       <li>Tu key vive en el archivo <code>.env</code> de tu PC y solo la usa el servidor local. Otras páginas web no pueden usar ese servidor.</li>
       <li>Tus archivos quedan en la carpeta de trabajo de tu PC.</li>
+      <li>En Word, solo el texto que eliges (la selección o el documento) se manda a tu proveedor.</li>
       <li>No hay cuenta, telemetría ni registro de uso en la nube. Los logs se guardan en tu equipo.</li>
       <li>Los cambios riesgosos piden tu confirmación: sobrescribir celdas, código que borra y escribir en otro libro.</li>
     </ul>
@@ -300,7 +320,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 
 <footer class="band" style="padding-block:24px"><div class="in">
   <span>© 2027 Francisco Guerrero · Licencia MIT</span>
-  <span><a href="https://github.com/Fjgl96/glm-excel">GitHub</a> · <a href="#inicio">Volver arriba</a></span>
+  <span><a href="https://github.com/Fjgl96/glm-excel">Excel y Word en GitHub</a> · <a href="https://github.com/Fjgl96/glm-ppt">PowerPoint en GitHub</a> · <a href="#inicio">Volver arriba</a></span>
 </div></footer>
 
 <script>
