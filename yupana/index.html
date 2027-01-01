@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yupana: IA para Excel y PowerPoint con tu propio modelo</title>
+<meta name="description" content="Yupana es un asistente de IA gratis y de código abierto para Excel y PowerPoint que trabaja con el modelo que tú elijas: GLM, DeepSeek, OpenRouter u Ollama. Tu API key y tus archivos se quedan en tu PC.">
+<link rel="canonical" href="https://fjgl96.github.io/yupana/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2262%22%20height%3D%2262%22%20rx%3D%2210%22%20fill%3D%22%230e6b3a%22/%3E%3Crect%20x%3D%226.00%22%20y%3D%226%22%20width%3D%2210.75%22%20height%3D%2252%22%20rx%3D%222.5%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2211.20%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2221.60%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2232.00%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2242.40%22%20r%3D%223.1%22%20fill%3D%22none%22%20stroke%3D%22%230e6b3a%22%20stroke-width%3D%221.6%22/%3E%3Ccircle%20cx%3D%2211.38%22%20cy%3D%2252.80%22%20r%3D%223.1%22%20fill%3D%22none%22%20stroke%3D%22%230e6b3a%22%20stroke-width%3D%221.6%22/%3E%3Crect%20x%3D%2219.75%22%20y%3D%226%22%20width%3D%2210.75%22%20height%3D%2252%22%20rx%3D%222.5%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2225.12%22%20cy%3D%2221.60%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2225.12%22%20cy%3D%2232.00%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2225.12%22%20cy%3D%2242.40%22%20r%3D%223.1%22%20fill%3D%22none%22%20stroke%3D%22%230e6b3a%22%20stroke-width%3D%221.6%22/%3E%3Crect%20x%3D%2233.50%22%20y%3D%226%22%20width%3D%2210.75%22%20height%3D%2252%22%20rx%3D%222.5%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2238.88%22%20cy%3D%2226.80%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3Ccircle%20cx%3D%2238.88%22%20cy%3D%2237.20%22%20r%3D%223.1%22%20fill%3D%22none%22%20stroke%3D%22%230e6b3a%22%20stroke-width%3D%221.6%22/%3E%3Crect%20x%3D%2247.25%22%20y%3D%226%22%20width%3D%2210.75%22%20height%3D%2252%22%20rx%3D%222.5%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%2252.62%22%20cy%3D%2232.00%22%20r%3D%223.6%22%20fill%3D%22%23d24726%22/%3E%3C/svg%3E">
+<meta property="og:title" content="Yupana: IA para Excel y PowerPoint con tu propio modelo">
+<meta property="og:description" content="Yupana es un asistente de IA gratis y de código abierto para Excel y PowerPoint que trabaja con el modelo que tú elijas: GLM, DeepSeek, OpenRouter u Ollama. Tu API key y tus archivos se quedan en tu PC.">
+<meta property="og:url" content="https://fjgl96.github.io/yupana/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1210);--ink:light-dark(#101418,#e9efeb);--mut:light-dark(#4a5550,#a8b5ae);
+--line:light-dark(#1f2a24,#cfd8d3);--soft:light-dark(#f1f4f2,#16201b);
+--xl:#0e6b3a;--xl2:#0a4f2b;--pp:#d24726;--ok:#11843f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:20px;font-weight:500}
+p{margin:0 0 .8em;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--xl2);color:#fff;padding:10px max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk";font-size:20px;margin-right:auto;display:flex;align-items:center;gap:8px}
+nav a{text-decoration:none;font-size:14.5px;opacity:.92}nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.hero{background:var(--xl);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{font-size:18px;color:#e4f2ea}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn.p{background:#fff;color:var(--xl2)}.btn:focus-visible{outline:3px solid var(--pp);outline-offset:2px}
+.price{display:flex;gap:14px;align-items:baseline;border-top:2px solid rgba(255,255,255,.5);padding-top:14px;margin-top:6px}
+.price strong{font-family:"Space Grotesk";font-size:44px;line-height:1}
+.price span{color:#e4f2ea;font-size:15px}
+/* maqueta */
+.win{background:#fff;color:#1b1f1d;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);border:2px solid #083d21;font-size:12.5px}
+.rib{background:#185c37;color:#fff;padding:6px 10px;display:flex;gap:14px;font-size:12px}
+.rib span:last-child{margin-left:auto;background:#fff;color:#185c37;border-radius:4px;padding:0 6px;font-weight:600}
+.fx{display:flex;gap:8px;border-bottom:1px solid #c9cfcb;padding:4px 8px;font-family:Consolas,monospace;font-size:12px}
+.fx b{color:#555;min-width:28px}
+.body{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.grid{overflow:hidden;border-right:2px solid #185c37}
+.grid table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.grid td,.grid th{border:1px solid #d5dad7;padding:3px 6px;text-align:right;white-space:nowrap}
+.grid th{background:#eef1ef;color:#555;font-weight:400}
+.grid td:first-child{text-align:left}
+.grid tr.t td{font-weight:700;border-top:2px solid #1b1f1d}
+.grid td.sel{outline:2px solid #107c41;outline-offset:-2px;background:#e6f4ec}
+.pane{padding:8px;display:flex;flex-direction:column;gap:6px;background:#fafbfa}
+.pane .h{display:flex;justify-content:space-between;font-weight:600}
+.pane .h i{font-style:normal;color:#11843f;font-weight:400}
+.plan{border:1px solid #c9cfcb;border-radius:6px;padding:5px 7px;background:#fff}
+.plan div{display:flex;gap:6px}.plan .d{color:#11843f;font-weight:700}.plan .w{color:#d24726;font-weight:700}
+.msg{border-radius:8px;padding:6px 8px}.msg.u{background:#185c37;color:#fff;align-self:flex-end;max-width:92%}.msg.b{background:#fff;border:1px solid #c9cfcb}
+.cap{font-size:13px;color:#cde6d7;margin-top:8px}
+/* secciones */
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:22px}
+.card{border:2px solid var(--line);border-radius:10px;padding:18px}
+.card p{margin:0;color:var(--mut)}
+.card .tag{display:inline-block;font-size:13px;font-weight:600;color:#fff;background:var(--xl);border-radius:4px;padding:1px 8px;margin-bottom:8px}
+.card .tag.pp{background:var(--pp)}
+.cost{background:var(--soft)}
+.rows{display:grid;gap:12px;margin-top:20px}
+.row{display:grid;grid-template-columns:minmax(0,180px) minmax(0,140px) minmax(0,1fr);gap:16px;align-items:center;border-left:6px solid var(--xl);background:var(--bg);padding:14px 18px;border-radius:0 8px 8px 0}
+.row.o{border-left-color:var(--pp)}
+.row b{font-family:"Space Grotesk";font-size:18px}
+.row .big{font-family:"Space Grotesk";font-size:30px;font-weight:700}
+.row p{margin:0;color:var(--mut)}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;margin-top:20px}
+.who h3{border-bottom:3px solid var(--pp);padding-bottom:6px}
+.cta{background:var(--xl2);color:#fff}
+.cta .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.cta ol{margin:0;padding-left:22px}.cta li{margin-bottom:10px}
+.cta code{background:rgba(255,255,255,.15);padding:1px 5px;border-radius:4px}
+.req{border:2px solid rgba(255,255,255,.6);border-radius:10px;padding:18px}
+.req dt{font-weight:600}.req dd{margin:0 0 10px;color:#d7eadf}
+.bench .bars{display:grid;gap:10px;margin-top:18px;max-width:900px}
+.bar{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr) 70px;gap:12px;align-items:center}
+.bar .tr{height:22px;background:var(--soft);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:var(--ok)}
+.bar .n{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.total{display:flex;gap:16px;align-items:baseline;margin-top:6px}
+.total strong{font-family:"Space Grotesk";font-size:56px;line-height:1;color:var(--ok)}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:18px}
+.road div{border-top:4px solid var(--pp);padding-top:10px}
+.road p{color:var(--mut);margin:0}
+.about{background:var(--soft)}
+.about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:20px}
+.marca{margin-bottom:12px}
+.tech .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:16px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 14px}
+.flow span{border:2px solid var(--line);border-radius:6px;padding:6px 10px;font-size:14.5px;font-weight:600}
+.flow em{font-style:normal;color:var(--pp);font-weight:700}
+details{border-bottom:2px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;min-height:32px}
+summary:focus-visible{outline:3px solid var(--pp);outline-offset:2px}
+details p{margin:8px 0 0;color:var(--mut)}
+.legal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px}
+.legal ul{padding-left:20px;margin:0}.legal li{margin-bottom:6px;color:var(--mut)}
+footer{background:var(--xl2);color:#d7eadf;font-size:14.5px}
+footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+@media(max-width:860px){.hero .in,.cta .in{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}nav a{display:none}nav a.k{display:inline}}
+@media(max-width:520px){.body{grid-template-columns:minmax(0,1fr)}.grid{border-right:0;border-bottom:2px solid #185c37}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <b><svg width="26" height="26" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="1" y="1" width="62" height="62" rx="10" fill="#0e6b3a"/><rect x="6.00" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="11.38" cy="11.20" r="3.6" fill="#d24726"/><circle cx="11.38" cy="21.60" r="3.6" fill="#d24726"/><circle cx="11.38" cy="32.00" r="3.6" fill="#d24726"/><circle cx="11.38" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><circle cx="11.38" cy="52.80" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="19.75" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="25.12" cy="21.60" r="3.6" fill="#d24726"/><circle cx="25.12" cy="32.00" r="3.6" fill="#d24726"/><circle cx="25.12" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="33.50" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="38.88" cy="26.80" r="3.6" fill="#d24726"/><circle cx="38.88" cy="37.20" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="47.25" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="52.62" cy="32.00" r="3.6" fill="#d24726"/></svg>Yupana</b>
+  <a href="#caracteristicas">Características</a>
+  <a href="#costo">Costo</a>
+  <a href="#descargar" class="k">Descargar</a>
+  <a href="#acerca">Acerca de</a>
+  <a href="#tecnico">Técnico</a>
+  <a href="#faq">FAQ</a>
+</div></nav>
+
+<header class="band hero" id="inicio"><div class="in">
+  <div>
+    <h1>IA dentro de Excel y PowerPoint, con el modelo que tú elijas.</h1>
+    <p>Yupana arma flujos de caja, revisa modelos financieros y lleva tus cifras a una diapositiva. Tu API key y tus archivos se quedan en tu PC.</p>
+    <div class="btns">
+      <a class="btn p" href="#descargar">Descargar para Windows</a>
+      <a class="btn" href="#caracteristicas">Ver qué hace</a>
+    </div>
+    <div class="price"><strong>$0</strong><span>Gratis y de código abierto. Sin suscripción ni cuenta. Solo pagas a tu proveedor lo que usas, o nada si corres un modelo en tu PC.</span></div>
+  </div>
+  <div>
+    <div class="win" role="img" aria-label="Maqueta de Excel con un flujo de caja a la izquierda y el panel de Yupana a la derecha, con un plan de tres pasos y la respuesta del asistente">
+      <div class="rib"><span>Inicio</span><span>Insertar</span><span>Fórmulas</span><span>Yupana</span></div>
+      <div class="fx"><b>D6</b><span>=D4-D5</span></div>
+      <div class="body">
+        <div class="grid"><table>
+          <tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+          <tr><th>1</th><td>Flujo de caja</td><td>Ene</td><td>Feb</td><td>Mar</td></tr>
+          <tr><th>2</th><td>Crecimiento</td><td>2%</td><td></td><td></td></tr>
+          <tr><th>3</th><td>Ventas</td><td>40,000</td><td>40,800</td><td>41,616</td></tr>
+          <tr><th>4</th><td>Margen bruto</td><td>26,000</td><td>26,520</td><td>27,050</td></tr>
+          <tr><th>5</th><td>Gastos fijos</td><td>18,000</td><td>18,000</td><td>18,000</td></tr>
+          <tr class="t"><th>6</th><td>Resultado</td><td>8,000</td><td>8,520</td><td class="sel">9,050</td></tr>
+        </table></div>
+        <div class="pane">
+          <div class="h">Yupana <i>● conectado</i></div>
+          <div class="msg u">Arma un flujo de 12 meses para una cafetería</div>
+          <div class="plan">
+            <div><span class="d">✓</span>Supuestos en B2</div>
+            <div><span class="d">✓</span>Ventas y margen</div>
+            <div><span class="w">●</span>Gastos y resultado</div>
+          </div>
+          <div class="msg b">Dejé fórmulas, no números fijos. El resultado sube de 8,000 a 9,050 en marzo.</div>
+        </div>
+      </div>
+    </div>
+    <div class="cap">Maqueta ilustrativa con cifras de ejemplo.</div>
+  </div>
+</div></header>
+
+<section class="band" id="caracteristicas"><div class="in">
+  <h2>Hace el trabajo en tu libro, paso a paso y a la vista</h2>
+  <p>Piensa un paso, cambia algo pequeño, revisa el resultado y sigue. Lo puedes detener cuando quieras y deshacer lo que hizo.</p>
+  <div class="feat">
+    <div class="card"><span class="tag">Excel</span><h3>Construye modelos financieros</h3><p>Flujo de caja descontado, tres estados financieros integrados y proyectos inmobiliarios con VAN y TIR, con recetas probadas.</p></div>
+    <div class="card"><span class="tag">Excel</span><h3>Revisa modelos ajenos</h3><p>Como un revisor senior: deja en el libro un backlog con la celda que prueba cada hallazgo, y un verificador aparte comprueba cada arreglo.</p></div>
+    <div class="card"><span class="tag">Excel</span><h3>Analiza archivos y fotos</h3><p>Adjuntas un Excel, CSV, PDF, Word o una captura. Lo procesa con Python en tu PC y lleva el resultado al libro.</p></div>
+    <div class="card"><span class="tag">Excel</span><h3>Busca puntos de quiebre</h3><p>Encuentra con qué valor de una entrada una fórmula llega a su objetivo, como el DSCR de 1.20x, y deja los supuestos como estaban.</p></div>
+    <div class="card"><span class="tag">Excel</span><h3>Sabe de Perú</h3><p>IGV, impuesto a la renta, gratificaciones, CTS y EsSalud bien calculados, y pregunta cuando falta un dato.</p></div>
+    <div class="card"><span class="tag pp">PowerPoint</span><h3>De Excel a la diapositiva</h3><p>Manda el paquete de cifras a PowerPoint sin descargar archivos. Revisas el borrador y lo insertas como diapositiva editable, también en formato de M&amp;A o de estados financieros.</p></div>
+  </div>
+</div></section>
+
+<section class="band cost" id="costo"><div class="in">
+  <h2>Yupana no cuesta. El modelo lo pones tú.</h2>
+  <p>Funciona con cualquier proveedor compatible con la API de OpenAI que soporte tool calling. Tú decides cuánto gastar.</p>
+  <div class="rows">
+    <div class="row"><b>Yupana</b><span class="big">$0</span><p>Para siempre. Sin prueba que se vence, sin cuenta y sin límite de mensajes de nuestro lado.</p></div>
+    <div class="row o"><b>Tu proveedor en la nube</b><span class="big">Pago por uso</span><p>Z.ai (GLM), DeepSeek u OpenRouter con tu propia API key. Pagas directo a ellos lo que consumes.</p></div>
+    <div class="row"><b>Un modelo en tu PC</b><span class="big">$0</span><p>Con Ollama, nada sale de tu equipo. Los modelos pequeños pueden fallar al usar herramientas.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="para-quien"><div class="in">
+  <h2>Pensado para quien no tiene una suscripción de IA en dólares</h2>
+  <div class="who">
+    <div><h3>Analistas y estudiantes de finanzas</h3><p>La misma ayuda que usan los equipos grandes para armar y revisar modelos, sin pagar una licencia.</p></div>
+    <div><h3>Pymes y contadores</h3><p>Flujos, presupuestos y cálculos laborales del Perú dentro del Excel que ya usan todos los días.</p></div>
+    <div><h3>Equipos con su propia infraestructura</h3><p>Quienes no pueden mandar sus datos a un servicio ajeno eligen su proveedor o corren el modelo en casa.</p></div>
+  </div>
+</div></section>
+
+<section class="band cta" id="descargar"><div class="in">
+  <div>
+    <h2>Instálalo en dos pasos</h2>
+    <ol>
+      <li>Descarga <a href="https://github.com/Fjgl96/glm-excel">Yupana para Excel</a> desde GitHub con <strong>Code &gt; Download ZIP</strong>, descomprímelo y abre <strong>Instalar-Yupana.cmd</strong>. Revisa Node.js, instala el certificado de tu PC, crea el acceso directo y abre Excel.</li>
+      <li>En el panel, elige tu proveedor, pega tu API key y pulsa <strong>Probar conexión</strong>. La key se guarda solo en tu PC.</li>
+    </ol>
+    <p>Para PowerPoint, pon <a href="https://github.com/Fjgl96/glm-ppt">Yupana para PowerPoint</a> en la carpeta de al lado antes de instalar: usa la misma configuración.</p>
+    <p>¿Se traba algo? Abre un issue en GitHub y lo vemos.</p>
+  </div>
+  <dl class="req">
+    <dt>Sistema</dt><dd>Windows con Excel y PowerPoint de Microsoft 365 de escritorio.</dd>
+    <dt>Node.js</dt><dd>18 o superior para Excel, 20.6 o superior para PowerPoint. Si no lo tienes, el instalador ofrece instalarlo.</dd>
+    <dt>Python 3 con pandas</dt><dd>Opcional, para analizar archivos. Anaconda ya lo trae.</dd>
+    <dt>Un modelo</dt><dd>Una API key de tu proveedor, u Ollama en tu PC.</dd>
+  </dl>
+</div></section>
+
+<section class="band bench" id="medido"><div class="in">
+  <h2>Medido, no supuesto</h2>
+  <p>Cada cambio en el agente se mide contra un banco de casos antes de entrar. Si suena mejor pero mide peor, no entra. Resultado de la v0.13.0 con GLM-5.4, tres repeticiones por caso, 12 de diciembre de 2026:</p>
+  <div class="total"><strong>211 de 213</strong><span>casos resueltos en Excel</span></div>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<section class="band" id="proximamente"><div class="in">
+  <h2>Lo que viene</h2>
+  <div class="road">
+    <div><h3>En la tienda de Microsoft</h3><p>Una versión que se instala desde Office, también en Office web y Mac, sin servidor en tu PC.</p></div>
+    <div><h3>Diapositivas desde el chat de Excel</h3><p>Pedir la diapositiva sin cambiar de aplicación.</p></div>
+  </div>
+</div></section>
+
+<section class="band about" id="acerca"><div class="in">
+  <h2>Acerca de Yupana</h2>
+  <div class="cols">
+    <div>
+      <div class="marca"><svg width="84" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yupana"><rect x="1" y="1" width="62" height="62" rx="10" fill="#0e6b3a"/><rect x="6.00" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="11.38" cy="11.20" r="3.6" fill="#d24726"/><circle cx="11.38" cy="21.60" r="3.6" fill="#d24726"/><circle cx="11.38" cy="32.00" r="3.6" fill="#d24726"/><circle cx="11.38" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><circle cx="11.38" cy="52.80" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="19.75" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="25.12" cy="21.60" r="3.6" fill="#d24726"/><circle cx="25.12" cy="32.00" r="3.6" fill="#d24726"/><circle cx="25.12" cy="42.40" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="33.50" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="38.88" cy="26.80" r="3.6" fill="#d24726"/><circle cx="38.88" cy="37.20" r="3.1" fill="none" stroke="#0e6b3a" stroke-width="1.6"/><rect x="47.25" y="6" width="10.75" height="52" rx="2.5" fill="#ffffff"/><circle cx="52.62" cy="32.00" r="3.6" fill="#d24726"/></svg></div>
+      <h3>El nombre</h3>
+      <p>La yupana era el ábaco de los incas: un tablero de casillas donde se llevaban las cuentas con semillas o piedras. Guamán Poma de Ayala la dibujó hacia 1615 a los pies del contador mayor, que sostiene un quipu. El logo toma ese tablero: cuatro columnas con cinco, tres, dos y un hoyo. Una hoja de cálculo es, en el fondo, lo mismo: casillas que guardan cuentas.</p>
+    </div>
+    <div>
+      <h3>La visión</h3>
+      <p>Las herramientas de IA para finanzas suelen venir con una suscripción en dólares y un modelo fijo, y mucha gente de la región se queda fuera. Yupana es gratis y abierta: la conectas al proveedor que ya usas o que puedes pagar, o a un modelo en tu propia PC. La idea no es cobrar por la herramienta, es que el acceso no dependa del presupuesto.</p>
+    </div>
+    <div>
+      <h3>El creador</h3>
+      <p>Francisco Guerrero, ingeniero mecatrónico y economista (M.A. en Economía, Universidad de San Andrés) y CFA charterholder. Trabaja en finanzas corporativas en Lima: planeamiento, control, tesorería y evaluación de inversiones. Construyó Yupana con los modelos y revisiones que hace en su día a día.</p>
+      <p><a href="https://www.linkedin.com/in/fguerrerol01">LinkedIn</a> · <a href="https://github.com/Fjgl96">GitHub</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band tech" id="tecnico"><div class="in">
+  <h2>Zona técnica</h2>
+  <div class="cols">
+    <div>
+      <h3>Código abierto de verdad</h3>
+      <p>Licencia MIT: puedes usarlo, modificarlo y usarlo en tu empresa. El código completo está en GitHub, no solo una parte.</p>
+      <h3>Cómo está hecho</h3>
+      <div class="flow"><span>Panel en Office</span><em>→</em><span>Servidor local HTTPS</span><em>→</em><span>Tu proveedor</span></div>
+      <p>El panel es HTML y JavaScript con Office.js. Un servidor Node en tu PC guarda la key y reenvía las llamadas. Python corre aparte, en una carpeta de trabajo y sin la key en su entorno.</p>
+    </div>
+    <div>
+      <h3>Contribuir</h3>
+      <p>Las ideas y los arreglos son bienvenidos. Antes de un pull request, <code>npm test</code> tiene que pasar, y un cambio en el prompt necesita una medición antes y después con el banco.</p>
+      <p>El archivo <code>AGENTS.md</code> explica la arquitectura y las reglas. También sirve para agentes de código como Claude Code u OpenCode.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="faq" style="background:var(--soft)"><div class="in">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿De verdad es gratis?</summary><p>Sí. Yupana no cobra nada y no tiene planes. El único gasto es lo que consumas con tu proveedor de IA, y es cero si usas Ollama en tu PC.</p></details>
+  <details><summary>¿Qué modelo me conviene?</summary><p>Por defecto usa GLM de Z.ai, que es con el que se mide el banco. También funciona con DeepSeek, OpenRouter u Ollama. Los modelos locales pequeños pueden fallar al usar herramientas.</p></details>
+  <details><summary>¿Puedo usar el GLM Coding Plan?</summary><p>No. Usa la API general de pago por uso de Z.ai: su política de uso no permite el Coding Plan en herramientas como esta.</p></details>
+  <details><summary>¿Funciona en Mac o en Excel web?</summary><p>Todavía no. Hoy funciona en Windows con Office de escritorio. La versión para la tienda de Microsoft es la que lo haría posible.</p></details>
+  <details><summary>¿Qué datos salen de mi PC?</summary><p>Lo que escribes en el chat, lo que el asistente lee de tu libro para responder y las fotos que adjuntas van a tu proveedor. Los archivos que adjuntas se procesan en tu PC y al modelo le llega lo que Python imprime. Nada pasa por un servidor nuestro: no hay uno.</p></details>
+  <details><summary>¿Es lo mismo que el Asistente GLM?</summary><p>Sí. Yupana es el nuevo nombre del Asistente GLM para Excel y de GLM para PowerPoint.</p></details>
+  <details><summary>¿Cómo se pronuncia?</summary><p>Yu-PA-na, con el acento en la segunda sílaba.</p></details>
+</div></section>
+
+<section class="band" id="privacidad"><div class="in legal">
+  <div>
+    <h2>Privacidad</h2>
+    <ul>
+      <li>Tu key vive en el archivo <code>.env</code> de tu PC y solo la usa el servidor local. Otras páginas web no pueden usar ese servidor.</li>
+      <li>Tus archivos quedan en la carpeta de trabajo de tu PC.</li>
+      <li>No hay cuenta, telemetría ni registro de uso en la nube. Los logs se guardan en tu equipo.</li>
+      <li>Los cambios riesgosos piden tu confirmación: sobrescribir celdas, código que borra y escribir en otro libro.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Términos</h2>
+    <ul>
+      <li>Se distribuye con licencia MIT, tal cual y sin garantía.</li>
+      <li>La IA puede equivocarse. Revisa las fórmulas y cifras antes de usarlas en una decisión.</li>
+      <li>El uso de tu proveedor se rige por sus propios términos y precios.</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="in">
+  <span>© 2027 Francisco Guerrero · Licencia MIT</span>
+  <span><a href="https://github.com/Fjgl96/glm-excel">GitHub</a> · <a href="#inicio">Volver arriba</a></span>
+</div></footer>
+
+<script>
+{
+  const data=[["Construir",35,36],["Corregir",21,21],["Revisar",21,21],["Perú",18,18],["Excel",42,42],["Entre libros",15,15],["Criterio",59,60]];
+  document.getElementById('bars').innerHTML=data.map(([k,a,t])=>`<div class="bar"><span>${k}</span><div class="tr"><i style="width:${(a/t*100).toFixed(1)}%"></i></div><span class="n">${a}/${t}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
