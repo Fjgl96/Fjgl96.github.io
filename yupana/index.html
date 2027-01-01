@@ -131,6 +131,18 @@ h3.sub{margin-top:30px;font-weight:700}
 .about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:20px}
 .marca{margin-bottom:12px}
 .tech .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:16px}
+.pordentro{margin-top:22px;border:2px solid var(--line);border-radius:10px;padding:14px 18px}
+.pordentro>p{color:var(--ink)}
+.tabla-flujo{overflow-x:auto;margin:14px 0}
+.tabla-flujo table{border-collapse:collapse;width:100%;min-width:720px;font-size:14.5px}
+.tabla-flujo th,.tabla-flujo td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.tabla-flujo thead th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+.tabla-flujo tbody th{text-align:left;font-weight:600;border-left:6px solid var(--c)}
+.tabla-flujo tbody th small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.tabla-flujo tr.fase th{color:#fff;background:var(--c);border-left:0;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.tabla-flujo .p1{--c:#1f4e9c}.tabla-flujo .p2{--c:#0e6b3a}.tabla-flujo .p3{--c:#d24726}
+.k{display:inline-block;border-radius:4px;padding:1px 8px;font-size:12.5px;font-weight:700;color:#fff}
+.k.lee{background:#1f4e9c}.k.esc{background:#d24726}.k.si{background:none;color:var(--c);font-size:18px;padding:0}
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 14px}
 .flow span{border:2px solid var(--line);border-radius:6px;padding:6px 10px;font-size:14.5px;font-weight:600}
 .flow em{font-style:normal;color:var(--pp);font-weight:700}
@@ -290,8 +302,8 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 </div></section>
 <section class="band alt" id="faq"><div class="in">
   <h2>Preguntas frecuentes</h2>
-  <details><summary>¿Qué modelo me conviene?</summary><p>Por defecto usa GLM de Z.ai, que es con el que se mide el banco. También funciona con DeepSeek, OpenRouter u Ollama.</p></details>
-  <details><summary>¿Puedo usar el GLM Coding Plan?</summary><p>No. Usa la API general de pago por uso de Z.ai: su política de uso no permite el Coding Plan en herramientas como esta.</p></details>
+  <details><summary>¿Qué modelo me conviene?</summary><p>Yupana corre con modelos de código abierto. Recomendamos DeepSeek, Amazon Ergo y GLM, pero funciona con cualquier proveedor compatible con la API de OpenAI, incluido uno en tu PC con Ollama. La calidad del resultado depende de qué tan bien razona el modelo y de que sepa usar herramientas (tool calling): un modelo pequeño puede perderse en un pedido largo.</p></details>
+  <details><summary>¿Qué cuenta del proveedor necesito?</summary><p>Una API key de pago por uso, la que el proveedor da para desarrolladores. Una suscripción a su chat, o un plan pensado para otras herramientas, no sirve: no trae una key de API o sus condiciones no permiten usarla aquí. Revisa las condiciones de tu proveedor antes de conectar. Con Ollama no necesitas cuenta.</p></details>
   <details><summary>¿En qué computadoras funciona?</summary><p>En Windows, con Excel, PowerPoint o Word de Microsoft 365 de escritorio. No funciona en Mac ni en Office web.</p></details>
   <details><summary>¿Necesito saber programar?</summary><p>No. El instalador deja todo listo y el panel te pide tu proveedor y tu key la primera vez. Solo necesitas una cuenta en un proveedor de IA, o un modelo en tu PC.</p></details>
 </div></section>
@@ -327,6 +339,31 @@ footer .in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
       <p>El archivo <code>AGENTS.md</code> explica la arquitectura y las reglas. También sirve para agentes de código como Claude Code u OpenCode.</p>
     </div>
   </div>
+  <details class="pordentro"><summary>Ver qué pasa por dentro con un pedido en Excel</summary>
+    <p>Cada fila es algo que hace Yupana con tu pedido, de arriba abajo. Las columnas dicen qué parte interviene: el panel, tu libro, el servidor en tu PC, tu proveedor del modelo o Python.</p>
+    <div class="tabla-flujo"><table>
+      <thead><tr><th scope="col">Qué hace</th><th scope="col">Panel</th><th scope="col">Libro</th><th scope="col">Servidor local</th><th scope="col">Tu proveedor</th><th scope="col">Python</th></tr></thead>
+      <tbody>
+            <tr class="fase p1"><th colspan="6" scope="colgroup">Preparar</th></tr>
+            <tr class="p1"><th scope="row">Arma el contexto<small>siempre: el mapa del libro va en el primer mensaje</small></th><td><b class="k si" role="img" aria-label="interviene">●</b></td><td><b class="k lee">lee</b></td><td></td><td></td><td></td></tr>
+            <tr class="p1"><th scope="row">Carga la skill o la guía de Excel que toca<small>si el pedido encaja con una</small></th><td></td><td></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td></tr>
+            <tr class="p1"><th scope="row">Te pregunta antes de empezar<small>solo si falta un dato crítico</small></th><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td><td></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td></tr>
+            <tr class="p1"><th scope="row">Muestra el plan de pasos<small>si son más de dos acciones</small></th><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td><td></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td></tr>
+            <tr class="fase p2"><th colspan="6" scope="colgroup">Trabajar paso a paso</th></tr>
+            <tr class="p2"><th scope="row">Pide el siguiente paso al modelo, en vivo<small>cada paso; el servidor pone la key</small></th><td></td><td></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td></tr>
+            <tr class="p2"><th scope="row">Revisa el tamaño de la acción<small>cada escritura: hasta 40 filas, 1.200 celdas u 8.000 caracteres de código</small></th><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td><td></td><td></td><td></td></tr>
+            <tr class="p2"><th scope="row">Espera tu confirmación<small>al sobrescribir celdas, con código que borra o al escribir en otro libro</small></th><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td><td></td><td></td><td></td></tr>
+            <tr class="p2"><th scope="row">Escribe y guarda una copia para Deshacer<small>cada escritura</small></th><td><b class="k si" role="img" aria-label="interviene">●</b></td><td><b class="k esc">escribe</b></td><td></td><td></td><td></td></tr>
+            <tr class="p2"><th scope="row">Revisa errores de Excel y una muestra de resultados<small>después de cada escritura; si hubo error, el modelo piensa más</small></th><td></td><td><b class="k lee">lee</b></td><td></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td></tr>
+            <tr class="p2"><th scope="row">Analiza el archivo que adjuntaste<small>si adjuntas uno; Python corre sin la key</small></th><td></td><td></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td><td><b class="k si" role="img" aria-label="interviene">●</b></td></tr>
+            <tr class="fase p3"><th colspan="6" scope="colgroup">Cerrar</th></tr>
+            <tr class="p3"><th scope="row">Un verificador aparte relee las celdas<small>en revisiones con backlog, antes de marcar un ítem como hecho</small></th><td></td><td><b class="k lee">lee</b></td><td></td><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td></tr>
+            <tr class="p3"><th scope="row">Te cuenta qué hizo<small>siempre</small></th><td><b class="k si" role="img" aria-label="interviene">●</b></td><td></td><td></td><td></td><td></td></tr>
+            <tr class="p3"><th scope="row">Deshace el cambio<small>si tú lo pides</small></th><td><b class="k si" role="img" aria-label="interviene">●</b></td><td><b class="k esc">escribe</b></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Word, PowerPoint y el navegador</strong> siguen un camino más corto: leen solo lo que eliges, el modelo responde y todo llega como borrador que tú insertas. Word y el navegador además comparan las cifras del resultado con las del original y te avisan si alguna cambió.</p>
+  </details>
 </div></section>
 <section class="band alt" id="privacidad"><div class="in legal">
   <div>
